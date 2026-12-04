@@ -24,9 +24,9 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 04/12/2026 às 01:04 · 60 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 04/12/2026 às 16:43 · 62 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-Primeira coleta: 60 vagas abertas — veja todas na página.
+Primeira coleta: 62 vagas abertas — veja todas na página.
 
 **Últimos 7 dias:**
 
@@ -47,7 +47,7 @@ Primeira coleta: 60 vagas abertas — veja todas na página.
 | backend-br | ok | 1 | 33 | 04/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 59 | 168 | 04/12 |
+| gupy | ok | 61 | 172 | 04/12 |
 | qa-brasil | ok | 0 | 3 | 04/12 |
 | react-brasil | desativada | 0 | 0 | — |
 

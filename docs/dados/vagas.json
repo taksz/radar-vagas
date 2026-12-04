@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T01:04:23-03:00",
+  "atualizado_em": "2026-12-04T16:43:51-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -27,7 +27,7 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 168,
+      "coletadas": 172,
       "erro": null,
       "ultima_ok": "2026-12-04",
       "falhas_seguidas": 0
@@ -198,6 +198,25 @@
       "link": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI2MDMzOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-10-07",
       "prazo": "2026-12-16",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12611191",
+      "fonte": "gupy",
+      "titulo": "Analista de Dados Júnior",
+      "empresa": "Casa dos Ventos",
+      "cidade": "Fortaleza",
+      "uf": "CE",
+      "modelo": "presencial",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI2MTExOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-02",
+      "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -750,6 +769,25 @@
       "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MjE3NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-11-19",
       "prazo": "2026-12-09",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12936178",
+      "fonte": "gupy",
+      "titulo": "Estágio em Projetos & Desenvolvimento de Produtos",
+      "empresa": "Positivo Tecnologia",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://positivotecnologia.gupy.io/job/eyJqb2JJZCI6MTI5MzYxNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-24",
+      "prazo": "2027-01-14",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
