@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>radar-vagas: estágio e júnior em Dados, Automação, Python e TI</title>
+  <meta name="description" content="Vagas de estágio, trainee e júnior em Dados, Automação, Python e TI, coletadas todo dia. Foco em vagas remotas e no Distrito Federal.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <a class="pular" href="#resultados">Pular para as vagas</a>
+
+  <header class="topo">
+    <div class="topo-linha">
+      <div class="marca">
+        <span class="radar" aria-hidden="true"></span>
+        <div>
+          <h1>radar-vagas</h1>
+          <p class="subtitulo">Estágio e júnior em Dados, Automação, Python e TI</p>
+        </div>
+      </div>
+      <button type="button" id="tema" class="botao-tema" aria-label="Tema: automático. Mudar tema">
+        <span class="tema-icone" aria-hidden="true"></span>
+        <span id="tema-rotulo">Tema: auto</span>
+      </button>
+    </div>
+    <p class="situacao" id="situacao">Carregando vagas…</p>
+  </header>
+
+  <main>
+    <form id="filtros" class="filtros" role="search" aria-label="Buscar e filtrar vagas">
+      <div class="busca">
+        <label for="q">Buscar por título ou empresa</label>
+        <input type="search" id="q" name="q" autocomplete="off" spellcheck="false" placeholder="ex.: dados, python, banco">
+      </div>
+
+      <details id="painel" class="painel">
+        <summary id="painel-resumo">Filtros</summary>
+        <div class="painel-corpo">
+          <fieldset class="grupo">
+            <legend>Local</legend>
+            <div class="opcoes">
+              <label class="chip"><input type="radio" name="local" value="rdf" checked><span>Remoto ou DF</span></label>
+              <label class="chip"><input type="radio" name="local" value="br"><span>Todo o Brasil</span></label>
+              <span class="campo-uf">
+                <label for="uf">Estado</label>
+                <select id="uf" name="uf">
+                  <option value="">Todos</option>
+                </select>
+              </span>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo">
+            <legend>Nível</legend>
+            <div class="opcoes">
+              <label class="chip"><input type="checkbox" name="nivel" value="estagio"><span>Estágio</span></label>
+              <label class="chip"><input type="checkbox" name="nivel" value="trainee"><span>Trainee</span></label>
+              <label class="chip"><input type="checkbox" name="nivel" value="junior"><span>Júnior</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo">
+            <legend>Modelo</legend>
+            <div class="opcoes">
+              <label class="chip"><input type="checkbox" name="modelo" value="remoto"><span>Remoto</span></label>
+              <label class="chip"><input type="checkbox" name="modelo" value="hibrido"><span>Híbrido</span></label>
+              <label class="chip"><input type="checkbox" name="modelo" value="presencial"><span>Presencial</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo">
+            <legend>Área</legend>
+            <div class="opcoes">
+              <label class="chip"><input type="checkbox" name="area" value="dados"><span>Dados</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="automacao"><span>Automação</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="python"><span>Python</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="ti"><span>TI</span></label>
+            </div>
+          </fieldset>
+
+          <div class="grupo grupo-final">
+            <span class="campo">
+              <label for="situacao-filtro">Situação</label>
+              <select id="situacao-filtro" name="situacao">
+                <option value="abertas">Abertas</option>
+                <option value="encerradas">Encerradas</option>
+                <option value="todas">Todas</option>
+              </select>
+            </span>
+            <span class="campo">
+              <label for="ordem">Ordenar</label>
+              <select id="ordem" name="ordem">
+                <option value="recentes">Mais recentes</option>
+                <option value="prazo">Prazo mais próximo</option>
+                <option value="titulo">Título (A–Z)</option>
+              </select>
+            </span>
+            <button type="button" id="limpar" class="botao-limpar">Limpar filtros</button>
+          </div>
+        </div>
+      </details>
+    </form>
+
+    <section class="resultados" id="resultados" tabindex="-1" aria-labelledby="contagem">
+      <h2 id="contagem" class="contagem" aria-live="polite">Carregando…</h2>
+      <p id="aviso" class="aviso" hidden></p>
+      <ol id="lista" class="lista"></ol>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>
+      Coleta diária na Gupy e em repositórios de vagas do GitHub. Vagas que somem da busca por três dias seguidos, ou com prazo vencido, contam como encerradas.
+    </p>
+    <nav aria-label="Links do projeto">
+      <a href="https://github.com/taksz/radar-vagas#readme">Como funciona</a>
+      <a href="https://github.com/taksz/radar-vagas">Código no GitHub</a>
+      <a href="dados/vagas.json">Dados brutos (vagas.json)</a>
+    </nav>
+  </footer>
+</body>
+</html>

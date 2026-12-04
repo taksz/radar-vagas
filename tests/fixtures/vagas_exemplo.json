@@ -1,0 +1,303 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-04T08:17:42-03:00",
+  "desde": "2026-11-01",
+  "pagina": "https://taksz.github.io/radar-vagas/",
+  "fontes": {
+    "backend-br": {
+      "status": "falhou",
+      "coletadas": 0,
+      "erro": "HTTP 503",
+      "ultima_ok": "2026-12-03",
+      "falhas_seguidas": 1
+    },
+    "frontendbr": {
+      "status": "desativada",
+      "coletadas": 0,
+      "erro": null,
+      "ultima_ok": null,
+      "falhas_seguidas": 0
+    },
+    "gupy": {
+      "status": "ok",
+      "coletadas": 41,
+      "erro": null,
+      "ultima_ok": "2026-12-04",
+      "falhas_seguidas": 0
+    }
+  },
+  "vagas": [
+    {
+      "id": "backend-br:2001",
+      "fonte": "backend-br",
+      "titulo": "[Remoto] Dev Back-end Júnior - Python / Django",
+      "empresa": null,
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "python",
+        "ti"
+      ],
+      "link": "https://github.com/backend-br/vagas/issues/2001",
+      "publicada_em": "2026-11-30",
+      "prazo": null,
+      "vista_em": "2026-12-01",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "backend-br:2002",
+      "fonte": "backend-br",
+      "titulo": "Dev <script>alert(1)</script> | x",
+      "empresa": null,
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://github.com/backend-br/vagas/issues/2002",
+      "publicada_em": "2026-12-03",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "backend-br:2003",
+      "fonte": "backend-br",
+      "titulo": "[Curitiba-PR] Estagiário de Automação Industrial",
+      "empresa": "Fábrica Araucária",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "automacao"
+      ],
+      "link": "https://github.com/backend-br/vagas/issues/2003",
+      "publicada_em": "2026-11-05",
+      "prazo": null,
+      "vista_em": "2026-11-06",
+      "encerrada_em": "2026-11-21",
+      "ausencias": 3
+    },
+    {
+      "id": "backend-br:2004",
+      "fonte": "backend-br",
+      "titulo": "Vaga com link estranho",
+      "empresa": "Teste Ltda",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "javascript:alert(2)",
+      "publicada_em": "2026-12-02",
+      "prazo": null,
+      "vista_em": "2026-12-02",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1001",
+      "fonte": "gupy",
+      "titulo": "Estágio em Análise de Dados",
+      "empresa": "Empresa Exemplo",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "python"
+      ],
+      "link": "https://exemplo.gupy.io/job/1001",
+      "publicada_em": "2026-12-01",
+      "prazo": "2026-12-20",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1002",
+      "fonte": "gupy",
+      "titulo": "Estágio em Automação de Processos (RPA)",
+      "empresa": "Cooperativa Cerrado",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "automacao"
+      ],
+      "link": "https://exemplo.gupy.io/job/1002",
+      "publicada_em": "2026-11-20",
+      "prazo": "2026-12-15",
+      "vista_em": "2026-12-03",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1003",
+      "fonte": "gupy",
+      "titulo": "Programa Trainee Tecnologia 2027",
+      "empresa": "Banco Planalto",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "trainee",
+      "areas": [
+        "ti",
+        "dados"
+      ],
+      "link": "https://exemplo.gupy.io/job/1003",
+      "publicada_em": "2026-11-10",
+      "prazo": "2027-01-10",
+      "vista_em": "2026-11-28",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1004",
+      "fonte": "gupy",
+      "titulo": "Analista de Dados Júnior",
+      "empresa": "Varejo Ipê",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://exemplo.gupy.io/job/1004",
+      "publicada_em": "2026-11-25",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1005",
+      "fonte": "gupy",
+      "titulo": "Estágio em Suporte de TI",
+      "empresa": "Hospital Buriti",
+      "cidade": "Goiânia",
+      "uf": "GO",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://exemplo.gupy.io/job/1005",
+      "publicada_em": "2026-11-15",
+      "prazo": "2026-11-30",
+      "vista_em": "2026-11-16",
+      "encerrada_em": "2026-11-30",
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1006",
+      "fonte": "gupy",
+      "titulo": "Desenvolvedor Python Júnior",
+      "empresa": "Agro Vereda",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "python",
+        "ti"
+      ],
+      "link": "https://exemplo.gupy.io/job/1006",
+      "publicada_em": "2026-11-29",
+      "prazo": null,
+      "vista_em": "2026-12-02",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1007",
+      "fonte": "gupy",
+      "titulo": "Estágio em Engenharia de Dados",
+      "empresa": "Energia Candango",
+      "cidade": "Taguatinga",
+      "uf": "DF",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "python"
+      ],
+      "link": "https://exemplo.gupy.io/job/1007",
+      "publicada_em": "2026-11-26",
+      "prazo": "2026-12-31",
+      "vista_em": "2026-11-27",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1008",
+      "fonte": "gupy",
+      "titulo": "Trainee em Inteligência de Dados",
+      "empresa": "Seguradora Pequi",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "presencial",
+      "nivel": "trainee",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://exemplo.gupy.io/job/1008",
+      "publicada_em": "2026-11-18",
+      "prazo": "2026-12-18",
+      "vista_em": "2026-11-19",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1009",
+      "fonte": "gupy",
+      "titulo": "Estágio em Desenvolvimento de Sistemas",
+      "empresa": "Tribunal Exemplo",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti",
+        "python"
+      ],
+      "link": "https://exemplo.gupy.io/job/1009",
+      "publicada_em": "2026-11-22",
+      "prazo": "2026-12-10",
+      "vista_em": "2026-11-23",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:1010",
+      "fonte": "gupy",
+      "titulo": "Assistente de Dados Júnior (Power BI)",
+      "empresa": "Logística Siriema",
+      "cidade": "Recife",
+      "uf": "PE",
+      "modelo": "hibrido",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://exemplo.gupy.io/job/1010",
+      "publicada_em": "2026-12-02",
+      "prazo": null,
+      "vista_em": "2026-12-03",
+      "encerrada_em": null,
+      "ausencias": 0
+    }
+  ]
+}
