@@ -74,3 +74,29 @@ def test_atualizar_sem_marcadores_erro(tmp_path):
     with pytest.raises(ErroDeReadme):
         atualizar(p, f"{INICIO}\nx\n{FIM}")
     assert p.read_text(encoding="utf-8") == "# sem marcadores\n"
+
+
+def test_bloco_escapa_link_e_imagem_na_empresa():
+    hostil = "![x](https://evil.example/p.png) [Clique](https://evil.example)"
+    v = vaga("x")
+    v.empresa = hostil
+    v.titulo = "Estágio! [Remoto]"
+    texto = bloco([v], fontes={"gupy": {"status": "falhou", "erro": "![e](https://evil.example)"}})
+    linha = next(l for l in texto.splitlines() if "https://x/x" in l)
+    assert r"\!\[x\](https://evil.example/p.png) \[Clique\](https://evil.example)" in linha
+    assert r"[Estágio\! \[Remoto\]](https://x/x)" in linha
+    sem_escapes = texto.replace(r"\[", "").replace(r"\]", "").replace(r"\!", "")
+    assert "](https://evil.example" not in sem_escapes
+    assert "![" not in sem_escapes
+
+
+def test_bloco_7_dias_linha_de_base_na_primeira_coleta():
+    vagas = [vaga("a", vista_em="2026-12-02"), vaga("b", vista_em="2026-12-02"),
+             vaga("c", vista_em="2026-12-04")]
+    h = hist(vagas, desde="2026-12-02")
+    texto = gerar_bloco(h, calcular(h, "2026-12-04"), 15)
+    assert "| 02/12 | linha de base | — |" in texto
+    assert "| 02/12 | 2 |" not in texto
+    assert "| 04/12 | 1 | 0 |" in texto
+    h = hist([vaga("a"), vaga("b")], desde="2026-12-04")
+    assert "| 04/12 | linha de base | — |" in gerar_bloco(h, calcular(h, "2026-12-04"), 15)

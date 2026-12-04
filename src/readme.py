@@ -15,15 +15,14 @@ class ErroDeReadme(Exception):
     """README sem os marcadores do bloco automático."""
 
 
-def _celula(texto: str | None, link: bool = False) -> str:
+def _celula(texto: str | None) -> str:
+    """Texto de fonte externa numa célula: sem quebra de linha, HTML, links nem imagens."""
     if not texto:
         return "—"
     t = re.sub(r"\s+", " ", str(texto)).strip()
     t = t.replace("\\", "\\\\").replace("|", "\\|")
     t = t.replace("<", "&lt;").replace(">", "&gt;")
-    if link:
-        t = t.replace("[", "\\[").replace("]", "\\]")
-    return t
+    return t.replace("[", "\\[").replace("]", "\\]").replace("!", "\\!")
 
 
 def _dia(iso: str | None) -> str:
@@ -60,7 +59,7 @@ def _novas(hist: Historico, resumo: Resumo, max_novas: int) -> list[str]:
     linhas += ["| Vaga | Empresa | Local | Modelo | Nível | Fonte |",
                "|---|---|---|---|---|---|"]
     for v in resumo.novas[:max_novas]:
-        titulo = _celula(v.titulo, link=True)
+        titulo = _celula(v.titulo)
         linhas.append(
             f"| [{titulo}]({v.link}) | {_celula(v.empresa)} | {_celula(_local(v))} | "
             f"{_celula(v.modelo)} | {_celula(v.nivel)} | {_celula(v.fonte)} |")
@@ -75,7 +74,10 @@ def gerar_bloco(hist: Historico, resumo: Resumo, max_novas: int) -> str:
     linhas += _novas(hist, resumo, max_novas)
     linhas += ["", "**Últimos 7 dias:**", "", "| Dia | Novas | Encerradas |", "|---|---|---|"]
     for dia, n, e in resumo.ultimos_7:
-        linhas.append(f"| {_dia(dia)} | {n} | {e} |")
+        if dia == hist.desde:  # a primeira coleta é a linha de base, não "N novas"
+            linhas.append(f"| {_dia(dia)} | linha de base | — |")
+        else:
+            linhas.append(f"| {_dia(dia)} | {n} | {e} |")
     linhas += ["", "**Fontes:**", "",
                "| Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |",
                "|---|---|---|---|---|"]
