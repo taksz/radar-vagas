@@ -1,0 +1,122 @@
+[
+  {
+    "id": 12859750,
+    "name": "Estágio em Análise de Dados e IA",
+    "applicationDeadline": "2027-01-08T00:00:00.000Z",
+    "careerPageName": "Instituto de Pesquisas ELDORADO",
+    "careerPageUrl": "",
+    "type": "vacancy_type_effective",
+    "publishedDate": "2026-11-23T11:38:02.839Z",
+    "workplaceType": "on-site",
+    "city": "Campinas",
+    "state": "São Paulo",
+    "jobUrl": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4NTk3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "badges": {
+      "friendlyBadge": true,
+      "isPWD": false
+    }
+  },
+  {
+    "id": 12855294,
+    "name": "Pessoa Estagiária de Dados",
+    "applicationDeadline": "2027-01-08T00:00:00.000Z",
+    "careerPageName": "AlmapBBDO",
+    "careerPageUrl": "",
+    "type": "vacancy_type_internship",
+    "publishedDate": "2026-11-23T05:47:49.823Z",
+    "workplaceType": "hybrid",
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "jobUrl": "https://almapbbdo.gupy.io/job/eyJqb2JJZCI6MTI4NTUyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+    "id": 12921749,
+    "name": "Programa Bora Crescer Juntos - Estágio em Dados - Bagé/RS",
+    "applicationDeadline": "2026-12-10T00:00:00.000Z",
+    "careerPageName": "Sicredi",
+    "careerPageUrl": "",
+    "type": "vacancy_type_internship",
+    "publishedDate": "2026-11-19T15:31:46.155Z",
+    "workplaceType": "on-site",
+    "city": "Bagé",
+    "state": "Rio Grande do Sul",
+    "jobUrl": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MjE3NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "badges": {
+      "friendlyBadge": true,
+      "isPWD": true
+    }
+  },
+  {
+    "id": 12759875,
+    "name": "Estágio em Dados e Tecnologia | São Paulo - SP ",
+    "applicationDeadline": "2027-01-31T00:00:00.000Z",
+    "careerPageName": "Programa de Estágio 2027 - Grupo Solví",
+    "careerPageUrl": "",
+    "type": "vacancy_type_internship",
+    "publishedDate": "2026-10-21T14:08:23.412Z",
+    "workplaceType": "on-site",
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "jobUrl": "https://programaestagiosolvi.gupy.io/job/eyJqb2JJZCI6MTI3NTk4NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+    "id": 12758740,
+    "name": "Estágio em Análise de Dados",
+    "applicationDeadline": "2027-01-18T00:00:00.000Z",
+    "careerPageName": "NCS",
+    "careerPageUrl": "",
+    "type": "vacancy_type_internship",
+    "publishedDate": "2026-10-21T13:22:14.905Z",
+    "workplaceType": "hybrid",
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "jobUrl": "https://ncs.gupy.io/job/eyJqb2JJZCI6MTI3NTg3NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "badges": {
+      "friendlyBadge": true,
+      "isPWD": true
+    }
+  },
+  {
+    "id": 12540405,
+    "name": "Estágio em Contabilidade: Dados e Inteligência Artificial",
+    "applicationDeadline": "2026-12-21T00:00:00.000Z",
+    "careerPageName": "Instituto Infnet - Venha ser estagiário ou trainee!",
+    "careerPageUrl": "",
+    "type": "vacancy_type_internship",
+    "publishedDate": "2026-09-21T12:08:13.756Z",
+    "workplaceType": "remote",
+    "city": "",
+    "state": "",
+    "jobUrl": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1NDA0MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  {
+    "id": 11358068,
+    "name": "Visagio Talentos - Estágio: Engenheiro(a) de Dados NE",
+    "applicationDeadline": "2026-12-31T00:00:00.000Z",
+    "careerPageName": "v(dev)",
+    "careerPageUrl": "",
+    "type": "vacancy_type_talent_pool",
+    "publishedDate": "2026-05-25T18:56:44.957Z",
+    "workplaceType": "on-site",
+    "city": "Recife",
+    "state": "Pernambuco",
+    "jobUrl": "https://vdev.gupy.io/job/eyJqb2JJZCI6MTEzNTgwNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "badges": {
+      "friendlyBadge": true,
+      "isPWD": true
+    }
+  },
+  {
+    "id": 12603398,
+    "name": "AZZAS F&L | Estágio em dados | Operações ",
+    "applicationDeadline": "2026-12-17T00:00:00.000Z",
+    "careerPageName": "AZZAS 2154 FASHION & LIFESTYLE",
+    "careerPageUrl": "",
+    "type": "vacancy_type_internship",
+    "publishedDate": "2026-10-07T19:15:42.214Z",
+    "workplaceType": "hybrid",
+    "city": "Rio de Janeiro",
+    "state": "Rio de Janeiro",
+    "jobUrl": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI2MDMzOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  }
+]
