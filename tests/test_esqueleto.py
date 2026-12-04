@@ -6,10 +6,10 @@ import yaml
 RAIZ = Path(__file__).resolve().parent.parent
 
 
-def test_vagas_json_vazio_valido():
+def test_vagas_json_valido():
     dados = json.loads((RAIZ / "docs" / "dados" / "vagas.json").read_text(encoding="utf-8"))
     assert set(dados) == {"versao", "atualizado_em", "desde", "pagina", "fontes", "vagas"}
-    assert dados["vagas"] == []
+    assert isinstance(dados["vagas"], list)
     assert dados["versao"] == 1
 
 

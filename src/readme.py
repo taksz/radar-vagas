@@ -91,13 +91,24 @@ def gerar_bloco(hist: Historico, resumo: Resumo, max_novas: int) -> str:
     return "\n".join(linhas)
 
 
-def atualizar(caminho: Path, bloco: str) -> None:
-    caminho = Path(caminho)
-    texto = caminho.read_text(encoding="utf-8")
+def _posicoes(texto: str, caminho: Path) -> tuple[int, int]:
     i = texto.find(INICIO)
     j = texto.find(FIM)
     if i == -1 or j == -1 or j < i or texto.count(INICIO) != 1 or texto.count(FIM) != 1:
         raise ErroDeReadme(f"Marcadores {INICIO} e {FIM} não encontrados em {caminho}.")
+    return i, j
+
+
+def verificar(caminho: Path) -> None:
+    """Levanta ErroDeReadme se o README não tem o par de marcadores."""
+    caminho = Path(caminho)
+    _posicoes(caminho.read_text(encoding="utf-8"), caminho)
+
+
+def atualizar(caminho: Path, bloco: str) -> None:
+    caminho = Path(caminho)
+    texto = caminho.read_text(encoding="utf-8")
+    i, j = _posicoes(texto, caminho)
     novo = texto[:i] + bloco + texto[j + len(FIM):]
     with open(caminho, "w", encoding="utf-8", newline="\n") as f:
         f.write(novo)

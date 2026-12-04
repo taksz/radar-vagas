@@ -225,7 +225,7 @@ def test_salvar_estavel(tmp_path):
     assert not list(tmp_path.glob("*.tmp"))
 
 
-def test_carrega_arquivo_de_fabrica():
+def test_carrega_arquivo_do_repositorio():
     p = Path(__file__).resolve().parent.parent / "docs" / "dados" / "vagas.json"
     h = carregar(p)
-    assert h.vagas == {} and h.desde is None
+    assert h.versao == 1 and isinstance(h.vagas, dict)

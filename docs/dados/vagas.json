@@ -1,8 +1,1218 @@
 {
   "versao": 1,
-  "atualizado_em": null,
-  "desde": null,
+  "atualizado_em": "2026-12-04T00:30:50-03:00",
+  "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
-  "fontes": {},
-  "vagas": []
+  "fontes": {
+    "backend-br": {
+      "status": "ok",
+      "coletadas": 33,
+      "erro": null,
+      "ultima_ok": "2026-12-04",
+      "falhas_seguidas": 0
+    },
+    "dotnetdevbr": {
+      "status": "desativada",
+      "coletadas": 0,
+      "erro": null,
+      "ultima_ok": null,
+      "falhas_seguidas": 0
+    },
+    "frontendbr": {
+      "status": "desativada",
+      "coletadas": 0,
+      "erro": null,
+      "ultima_ok": null,
+      "falhas_seguidas": 0
+    },
+    "gupy": {
+      "status": "ok",
+      "coletadas": 168,
+      "erro": null,
+      "ultima_ok": "2026-12-04",
+      "falhas_seguidas": 0
+    },
+    "qa-brasil": {
+      "status": "ok",
+      "coletadas": 3,
+      "erro": null,
+      "ultima_ok": "2026-12-04",
+      "falhas_seguidas": 0
+    },
+    "react-brasil": {
+      "status": "desativada",
+      "coletadas": 0,
+      "erro": null,
+      "ultima_ok": null,
+      "falhas_seguidas": 0
+    }
+  },
+  "vagas": [
+    {
+      "id": "backend-br:12493",
+      "fonte": "backend-br",
+      "titulo": "[Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital",
+      "empresa": null,
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "dados",
+        "python",
+        "ti"
+      ],
+      "link": "https://github.com/backend-br/vagas/issues/12493",
+      "publicada_em": "2026-11-07",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:11365447",
+      "fonte": "gupy",
+      "titulo": "Estágio em Pesquisa e Desenvolvimento - Campinas/SP ",
+      "empresa": "Ecolab",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://ecolab.gupy.io/job/eyJqb2JJZCI6MTEzNjU0NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-05-26",
+      "prazo": "2027-02-24",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12072767",
+      "fonte": "gupy",
+      "titulo": "Estágio de Suporte Acadêmico",
+      "empresa": "Instituto Infnet - Venha ser estagiário ou trainee!",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTIwNzI3NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-08-13",
+      "prazo": "2027-02-25",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12170231",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI (Help Desk)",
+      "empresa": "Ecogen Brasil",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://ecogenbrasil.gupy.io/job/eyJqb2JJZCI6MTIxNzAyMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-09-02",
+      "prazo": "2027-01-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12230685",
+      "fonte": "gupy",
+      "titulo": "PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado",
+      "empresa": "Inatel",
+      "cidade": "Santa Rita do Sapucaí",
+      "uf": "MG",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTIyMzA2ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-08-26",
+      "prazo": "2026-12-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12512344",
+      "fonte": "gupy",
+      "titulo": "Trainee em Controladoria e Sistemas",
+      "empresa": "Instituto Infnet - Venha ser estagiário ou trainee!",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "trainee",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1MTIzNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-09-17",
+      "prazo": "2026-12-20",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12540405",
+      "fonte": "gupy",
+      "titulo": "Estágio em Contabilidade: Dados e Inteligência Artificial",
+      "empresa": "Instituto Infnet - Venha ser estagiário ou trainee!",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1NDA0MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-09-21",
+      "prazo": "2026-12-20",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12603398",
+      "fonte": "gupy",
+      "titulo": "AZZAS F&L | Estágio em dados | Operações ",
+      "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI2MDMzOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-07",
+      "prazo": "2026-12-16",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12694290",
+      "fonte": "gupy",
+      "titulo": "Estágio de desenvolvimento",
+      "empresa": "Impacta",
+      "cidade": "Cajamar",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://impactabrazil.gupy.io/job/eyJqb2JJZCI6MTI2OTQyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-07",
+      "prazo": "2026-12-05",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12724768",
+      "fonte": "gupy",
+      "titulo": "ESTÁGIO - TI LOGÍSTICA",
+      "empresa": "Tambasa Atacadistas",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://tambasa.gupy.io/job/eyJqb2JJZCI6MTI3MjQ3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-16",
+      "prazo": "2026-12-12",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12734109",
+      "fonte": "gupy",
+      "titulo": "Pessoa Estagiária em Pesquisa & Desenvolvimento ",
+      "empresa": "Construtora Alea",
+      "cidade": "Jaguariúna",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://alea.gupy.io/job/eyJqb2JJZCI6MTI3MzQxMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-19",
+      "prazo": "2026-12-13",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12734662",
+      "fonte": "gupy",
+      "titulo": "Estágio de Desenvolvimento e Aplicações",
+      "empresa": "QCA",
+      "cidade": "Recife",
+      "uf": "PE",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI3MzQ2NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-15",
+      "prazo": "2026-12-13",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12758740",
+      "fonte": "gupy",
+      "titulo": "Estágio em Análise de Dados",
+      "empresa": "NCS",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://ncs.gupy.io/job/eyJqb2JJZCI6MTI3NTg3NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-21",
+      "prazo": "2027-01-17",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12759875",
+      "fonte": "gupy",
+      "titulo": "Estágio em Dados e Tecnologia | São Paulo - SP ",
+      "empresa": "Programa de Estágio 2027 - Grupo Solví",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://programaestagiosolvi.gupy.io/job/eyJqb2JJZCI6MTI3NTk4NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-21",
+      "prazo": "2027-01-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12783635",
+      "fonte": "gupy",
+      "titulo": "Engenheiro(a) de Dados Júnior (PJ)",
+      "empresa": "PRIO",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "presencial",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://prio.gupy.io/job/eyJqb2JJZCI6MTI3ODM2MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-26",
+      "prazo": "2026-12-24",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12790430",
+      "fonte": "gupy",
+      "titulo": "AZZAS F&L | Estágio em Desenvolvimento de Fornecedores | Operações ",
+      "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI3OTA0MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-03",
+      "prazo": "2026-12-25",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12797524",
+      "fonte": "gupy",
+      "titulo": "Engenheiro(a) de Dados Junior (Google Cloud)",
+      "empresa": "Leega Consultoria",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI3OTc1MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-28",
+      "prazo": "2026-12-26",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12803734",
+      "fonte": "gupy",
+      "titulo": "Estágio em Governança de Dados/Processos",
+      "empresa": "NCS",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://ncs.gupy.io/job/eyJqb2JJZCI6MTI4MDM3MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-10-29",
+      "prazo": "2026-12-27",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12834085",
+      "fonte": "gupy",
+      "titulo": "Estágio - Setor TI (Desenvolvimento)",
+      "empresa": "Cedisa Central de Aço S/A",
+      "cidade": "Serra",
+      "uf": "ES",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://cedisa.gupy.io/job/eyJqb2JJZCI6MTI4MzQwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-04",
+      "prazo": "2027-01-02",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12836993",
+      "fonte": "gupy",
+      "titulo": "Analista de Sistemas (Desenvolvedor Java) Júnior",
+      "empresa": "DANIEL",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://daniel-ip.gupy.io/job/eyJqb2JJZCI6MTI4MzY5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-04",
+      "prazo": "2026-12-13",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12844780",
+      "fonte": "gupy",
+      "titulo": "Pessoa Desenvolvedora de IA/RPA  - Junior ",
+      "empresa": "BIP Brasil",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "automacao"
+      ],
+      "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-05",
+      "prazo": "2027-01-03",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12844849",
+      "fonte": "gupy",
+      "titulo": "Desenvolvedor Full Stack  - Junior ",
+      "empresa": "BIP Brasil",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-05",
+      "prazo": "2027-01-03",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12847248",
+      "fonte": "gupy",
+      "titulo": "ESTÁGIO - TI",
+      "empresa": "Net Turbo Telecom",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://netturbotelecom.gupy.io/job/eyJqb2JJZCI6MTI4NDcyNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-06",
+      "prazo": "2026-12-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12855294",
+      "fonte": "gupy",
+      "titulo": "Pessoa Estagiária de Dados",
+      "empresa": "AlmapBBDO",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://almapbbdo.gupy.io/job/eyJqb2JJZCI6MTI4NTUyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-23",
+      "prazo": "2027-01-07",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12859750",
+      "fonte": "gupy",
+      "titulo": "Estágio em Análise de Dados e IA",
+      "empresa": "Instituto de Pesquisas ELDORADO",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6MTI4NTk3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-23",
+      "prazo": "2027-01-07",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12873636",
+      "fonte": "gupy",
+      "titulo": "Estágio em Desenvolvimento e Aplicações",
+      "empresa": "QCA",
+      "cidade": "Recife",
+      "uf": "PE",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://qca.gupy.io/job/eyJqb2JJZCI6MTI4NzM2MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-11",
+      "prazo": "2027-01-09",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12879986",
+      "fonte": "gupy",
+      "titulo": "Analista de Suporte Sistemas Junior",
+      "empresa": "Nexdom Healthtech",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTI4Nzk5ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-13",
+      "prazo": "2027-01-10",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12881617",
+      "fonte": "gupy",
+      "titulo": "CIDC - Estágio em Desenvolvimento de Software",
+      "empresa": "Inatel",
+      "cidade": "Santa Rita do Sapucaí",
+      "uf": "MG",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI4ODE2MTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-16",
+      "prazo": "2027-02-10",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12890837",
+      "fonte": "gupy",
+      "titulo": "ESTÁGIO EM TI - DESENVOLVEDOR ",
+      "empresa": "Grupo CEV",
+      "cidade": "Teresina",
+      "uf": "PI",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://grupocev.gupy.io/job/eyJqb2JJZCI6MTI4OTA4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-13",
+      "prazo": "2027-01-24",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12891329",
+      "fonte": "gupy",
+      "titulo": "Estágio no Setor de Desenvolvimento, Dados e Portfólio de TI",
+      "empresa": "Oportunidades Petros",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "ti"
+      ],
+      "link": "https://petros.gupy.io/job/eyJqb2JJZCI6MTI4OTEzMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-13",
+      "prazo": "2026-12-03",
+      "vista_em": "2026-12-04",
+      "encerrada_em": "2026-12-04",
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12891895",
+      "fonte": "gupy",
+      "titulo": "Estágio em CATIA - Desenvolvimento de Produto",
+      "empresa": "EDAG Group",
+      "cidade": "São Bernardo do Campo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://edag.gupy.io/job/eyJqb2JJZCI6MTI4OTE4OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-16",
+      "prazo": "2027-01-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12896324",
+      "fonte": "gupy",
+      "titulo": "Estágio em Desenvolvimento de Software ",
+      "empresa": "Gertec Brasil",
+      "cidade": "Diadema",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://gertec.gupy.io/job/eyJqb2JJZCI6MTI4OTYzMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-01",
+      "prazo": "2027-01-03",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12897152",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI | CAT (Central de Atendimento e Monitoramento)",
+      "empresa": "Oportunidades de Estágio VINCI Energies",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://programa-estagio-ve.gupy.io/job/eyJqb2JJZCI6MTI4OTcxNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-16",
+      "prazo": "2027-01-14",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12897310",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI | HDI ",
+      "empresa": "Oportunidades de Estágio VINCI Energies",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://programa-estagio-ve.gupy.io/job/eyJqb2JJZCI6MTI4OTczMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-16",
+      "prazo": "2027-01-14",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12913358",
+      "fonte": "gupy",
+      "titulo": "Estágio Pesquisa e Desenvolvimento",
+      "empresa": "Villares Metals",
+      "cidade": "Sumaré",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://villaresmetals.gupy.io/job/eyJqb2JJZCI6MTI5MTMzNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-18",
+      "prazo": "2026-12-14",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12914410",
+      "fonte": "gupy",
+      "titulo": "Estágio em Infraestrutura de TI",
+      "empresa": "Grupo Ignição Digital",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://ignicaodigital.gupy.io/job/eyJqb2JJZCI6MTI5MTQ0MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-18",
+      "prazo": "2026-12-27",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12921749",
+      "fonte": "gupy",
+      "titulo": "Programa Bora Crescer Juntos - Estágio em Dados - Bagé/RS",
+      "empresa": "Sicredi",
+      "cidade": "Bagé",
+      "uf": "RS",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MjE3NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-19",
+      "prazo": "2026-12-09",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12938763",
+      "fonte": "gupy",
+      "titulo": "Estágio em Tecnologia, Automação e IA",
+      "empresa": "Faça parte do nosso time",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "automacao"
+      ],
+      "link": "https://limalobatocolen.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-24",
+      "prazo": "2027-01-22",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12938825",
+      "fonte": "gupy",
+      "titulo": "Analista de Dados Junior ",
+      "empresa": "Confidencial Geral",
+      "cidade": "Blumenau",
+      "uf": "SC",
+      "modelo": "presencial",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://vagasconfidenciais2023.gupy.io/job/eyJqb2JJZCI6MTI5Mzg4MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-27",
+      "prazo": "2027-01-22",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12947090",
+      "fonte": "gupy",
+      "titulo": "Programa de Estágio - Automação Industrial - Lorena/SP ",
+      "empresa": "Vagas Valgroup",
+      "cidade": "Lorena",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "automacao"
+      ],
+      "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NDcwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-26",
+      "prazo": "2026-12-08",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12949452",
+      "fonte": "gupy",
+      "titulo": "Desenvolvedor(a) Back-End Laravel - Júnior (Remoto) ",
+      "empresa": "VExpenses",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://vexpenses.gupy.io/job/eyJqb2JJZCI6MTI5NDk0NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-26",
+      "prazo": "2026-12-17",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12951699",
+      "fonte": "gupy",
+      "titulo": "Analista de Dados Júnior",
+      "empresa": "Faça parte do time Mercantil",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "modelo": "hibrido",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://mercantil.gupy.io/job/eyJqb2JJZCI6MTI5NTE2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-26",
+      "prazo": "2026-12-12",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12954743",
+      "fonte": "gupy",
+      "titulo": "Engenheiro(a) de Software Júnior (IA e Automação)",
+      "empresa": "Carreiras SoftExpert",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "automacao",
+        "ti"
+      ],
+      "link": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NTQ3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-27",
+      "prazo": "2026-12-18",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12955781",
+      "fonte": "gupy",
+      "titulo": "12955781 - TÉCNICO DE SUPORTE JÚNIOR",
+      "empresa": "Quality Digital",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5NTU3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-02",
+      "prazo": "2027-01-25",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12956251",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI ",
+      "empresa": "Programa de Estágio | Tecon Suape",
+      "cidade": "Ipojuca",
+      "uf": "PE",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagioteconsuape.gupy.io/job/eyJqb2JJZCI6MTI5NTYyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-27",
+      "prazo": "2027-01-25",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12959769",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI - Infraestrutura",
+      "empresa": "Programa de Estágio | Tecon Suape",
+      "cidade": "Ipojuca",
+      "uf": "PE",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagioteconsuape.gupy.io/job/eyJqb2JJZCI6MTI5NTk3NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-11-30",
+      "prazo": "2027-01-04",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12965048",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI",
+      "empresa": "Sun Pharma",
+      "cidade": "Barueri",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://sunpharma.gupy.io/job/eyJqb2JJZCI6MTI5NjUwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-01",
+      "prazo": "2027-02-19",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12966996",
+      "fonte": "gupy",
+      "titulo": "Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação)",
+      "empresa": "Carreiras SoftExpert",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "automacao",
+        "python",
+        "ti"
+      ],
+      "link": "https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-01",
+      "prazo": "2026-12-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12968712",
+      "fonte": "gupy",
+      "titulo": "Programa de Estágio - TI / Soluções Digitais - Lorena/SP ",
+      "empresa": "Vagas Valgroup",
+      "cidade": "Lorena",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-01",
+      "prazo": "2026-12-08",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12968781",
+      "fonte": "gupy",
+      "titulo": "Programa de Estágio - Inteligência Artificial / Desenvolvimento - Lorena/SP ",
+      "empresa": "Vagas Valgroup",
+      "cidade": "Lorena",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-01",
+      "prazo": "2026-12-08",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12968915",
+      "fonte": "gupy",
+      "titulo": "Programa de Estágio - Dados & Inteligência Artificial - Lorena/SP ",
+      "empresa": "Vagas Valgroup",
+      "cidade": "Lorena",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg5MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-01",
+      "prazo": "2026-12-08",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12972961",
+      "fonte": "gupy",
+      "titulo": "Estágio - Pesquisa, Desenvolvimento e Inovação ",
+      "empresa": "Estágio na Trombini",
+      "cidade": "Fraiburgo",
+      "uf": "SC",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://trombini-estagio.gupy.io/job/eyJqb2JJZCI6MTI5NzI5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-02",
+      "prazo": "2026-12-30",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12973691",
+      "fonte": "gupy",
+      "titulo": "ESTÁGIO TI SUPORTE - CEV KENNEDY",
+      "empresa": "Grupo CEV",
+      "cidade": "Teresina",
+      "uf": "PI",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://grupocev.gupy.io/job/eyJqb2JJZCI6MTI5NzM2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-03",
+      "prazo": "2026-12-15",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12975965",
+      "fonte": "gupy",
+      "titulo": "Programa de Estágio - TI - Lorena/SP ",
+      "empresa": "Vagas Valgroup",
+      "cidade": "Lorena",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NzU5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-02",
+      "prazo": "2026-12-08",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12979267",
+      "fonte": "gupy",
+      "titulo": "Estágio em Desenvolvimento Android",
+      "empresa": "SiDi",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5NzkyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-03",
+      "prazo": "2027-01-31",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12979977",
+      "fonte": "gupy",
+      "titulo": "Administrador de Sistemas Trainee (NOC) - Temporário",
+      "empresa": "Edge.UOL",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "trainee",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://edgeuol.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-03",
+      "prazo": "2027-04-29",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12980110",
+      "fonte": "gupy",
+      "titulo": "Estágio em Desenvolvimento de Software (Data Operations)",
+      "empresa": "SiDi",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "ti"
+      ],
+      "link": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-03",
+      "prazo": "2027-01-31",
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:2660398",
+      "fonte": "gupy",
+      "titulo": "Estágio de Desenvolvimento de Produtos Automotivos (Eletroeletrônica)",
+      "empresa": "IDIADA",
+      "cidade": "São Bernardo do Campo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://idiada&75218&inactive.gupy.io/job/eyJqb2JJZCI6MjY2MDM5OCwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
+      "publicada_em": "2022-07-22",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:6703117",
+      "fonte": "gupy",
+      "titulo": "Estagio TI - Suporte N1",
+      "empresa": "Stefanini Group",
+      "cidade": "Sorocaba",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6NjcwMzExNywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
+      "publicada_em": "2024-02-01",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:7136838",
+      "fonte": "gupy",
+      "titulo": "Desenvolvedor Júnior (São Paulo/SP)",
+      "empresa": "Alares Internet",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://alaresinternet.gupy.io/job/eyJqb2JJZCI6NzEzNjgzOCwic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
+      "publicada_em": "2024-05-08",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:7433203",
+      "fonte": "gupy",
+      "titulo": "Estágio em Desenvolvimento de Software",
+      "empresa": "Nelogica",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://nelogica.gupy.io/job/eyJqb2JJZCI6NzQzMzIwMywic291cmNlIjoiZ3VweV9wb3J0YWwifQ==?jobBoardSource=gupy_portal",
+      "publicada_em": "2024-07-08",
+      "prazo": null,
+      "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    }
+  ]
 }
