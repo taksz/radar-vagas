@@ -1,0 +1,106 @@
+name: Coleta diária de vagas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 11 * * *" # 8h17 de Brasília (UTC-3); minuto "quebrado" sofre menos atraso que :00
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    name: Testes
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Configurar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Rodar os testes
+        run: python -m pytest --cov=src
+
+  coletar:
+    name: Coletar vagas
+    needs: testes
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: coleta
+      cancel-in-progress: false
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Configurar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Coletar as vagas
+        id: coleta
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python src/cli.py coletar --mensagem "$RUNNER_TEMP/msg.txt" || echo "falhou=true" >> "$GITHUB_OUTPUT"
+
+      - name: Salvar os dados no repositório
+        run: |
+          git config user.name "Arthur Gomes"
+          git config user.email "203029265+taksz@users.noreply.github.com"
+          git add README.md docs/dados
+          git diff --staged --quiet && exit 0
+          git commit -F "$RUNNER_TEMP/msg.txt"
+          git pull --rebase origin main && git push origin HEAD:main
+
+      - name: Falhar o job se a coleta falhou
+        if: steps.coleta.outputs.falhou == 'true'
+        run: exit 1
+
+  publicar:
+    name: Publicar a página
+    needs: [testes, coletar]
+    if: always() && needs.testes.result == 'success' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    concurrency:
+      group: pages
+    steps:
+      - name: Baixar o código mais recente
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurar o Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar a pasta docs
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Publicar no Pages
+        uses: actions/deploy-pages@v4
