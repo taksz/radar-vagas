@@ -277,6 +277,11 @@ h1 {
   background: var(--ok);
 }
 
+.fonte-outra::before {
+  background: transparent;
+  border: 1.5px solid var(--texto-suave);
+}
+
 .fonte-falhou {
   color: var(--falha);
   font-weight: 600;

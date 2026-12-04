@@ -20,6 +20,37 @@ var ROTULOS = {
   area: { dados: "Dados", automacao: "Automação", python: "Python", ti: "TI" }
 };
 
+function temChave(objeto, chave) {
+  return Object.prototype.hasOwnProperty.call(objeto, chave);
+}
+
+/* Rótulo legível de nível, modelo ou área. Só chaves próprias do dicionário:
+ * um valor como "constructor" não pode ler o protótipo do objeto. */
+function rotulo(tipo, valor) {
+  var tabela = ROTULOS[tipo];
+  var chave = String(valor);
+  if (temChave(tabela, chave)) return tabela[chave];
+  if (tipo === "area") return chave;
+  return tabela.nao_informado;
+}
+
+/* Fontes do cabeçalho, em ordem alfabética, incluindo as desativadas. */
+function listarFontes(fontes) {
+  if (!fontes || typeof fontes !== "object") return [];
+  return Object.keys(fontes).filter(function (nome) {
+    return fontes[nome] && typeof fontes[nome] === "object";
+  }).sort().map(function (nome) {
+    var f = fontes[nome];
+    var status = String(f.status || "desconhecido");
+    return {
+      nome: nome,
+      status: status,
+      classe: status === "ok" ? "fonte-ok" : status === "falhou" ? "fonte-falhou" : "fonte-outra",
+      erro: f.erro ? String(f.erro) : null
+    };
+  });
+}
+
 function estadoPadrao() {
   return { q: "", local: "rdf", uf: "", nivel: [], modelo: [], area: [], situacao: "abertas", ordem: "recentes" };
 }
@@ -198,6 +229,8 @@ if (typeof module !== "undefined" && module.exports) {
     lerEstadoDaUrl: lerEstadoDaUrl,
     escreverEstadoNaUrl: escreverEstadoNaUrl,
     ehLinkSeguro: ehLinkSeguro,
+    rotulo: rotulo,
+    listarFontes: listarFontes,
     estadoPadrao: estadoPadrao,
     formatarData: formatarData,
     formatarAtualizacao: formatarAtualizacao,
@@ -359,8 +392,8 @@ if (typeof document !== "undefined") {
         if (nova) titulo.appendChild(el("span", "selo-nova", "Nova"));
         titulo.appendChild(el("span", null, v.titulo || "Vaga sem título"));
         cabeca.appendChild(titulo);
-        cabeca.appendChild(el("span", "vaga-nivel nivel-" + (ROTULOS.nivel[v.nivel] ? v.nivel : "nao_informado"),
-          ROTULOS.nivel[v.nivel] || ROTULOS.nivel.nao_informado));
+        var nivelConhecido = temChave(ROTULOS.nivel, String(v.nivel)) ? v.nivel : "nao_informado";
+        cabeca.appendChild(el("span", "vaga-nivel nivel-" + nivelConhecido, rotulo("nivel", nivelConhecido)));
         artigo.appendChild(cabeca);
 
         var meta = el("ul", "vaga-meta");
@@ -368,8 +401,8 @@ if (typeof document !== "undefined") {
         [
           v.empresa || "Empresa não informada",
           textoLocal(v),
-          ROTULOS.modelo[v.modelo] || ROTULOS.modelo.nao_informado,
-          (v.areas || []).map(function (a) { return ROTULOS.area[a] || a; }).join(", ")
+          rotulo("modelo", v.modelo),
+          (Array.isArray(v.areas) ? v.areas : []).map(function (a) { return rotulo("area", a); }).join(", ")
         ].forEach(function (texto, i) {
           if (!texto) return;
           var li = el("li", i === 0 && !v.empresa ? "vazio" : null, texto);
@@ -499,19 +532,13 @@ if (typeof document !== "undefined") {
         situacao.replaceChildren();
         var quando = formatarAtualizacao(dados.atualizado_em);
         situacao.appendChild(el("span", "atualizado", quando ? "Atualizado em " + quando : "Data de atualização desconhecida"));
-        var fontes = dados.fontes && typeof dados.fontes === "object" ? dados.fontes : {};
-        var nomes = Object.keys(fontes).filter(function (nome) {
-          return fontes[nome] && fontes[nome].status !== "desativada";
-        }).sort();
-        if (!nomes.length) return;
+        var fontes = listarFontes(dados.fontes);
+        if (!fontes.length) return;
         var listaFontes = el("ul", "fontes");
         listaFontes.setAttribute("aria-label", "Situação das fontes na última coleta");
-        nomes.forEach(function (nome) {
-          var f = fontes[nome];
-          var status = String(f.status || "desconhecido");
-          var classe = status === "ok" ? "fonte-ok" : status === "falhou" ? "fonte-falhou" : "fonte-outra";
-          var li = el("li", "fonte " + classe, nome + " " + status);
-          if (f.erro) li.title = String(f.erro);
+        fontes.forEach(function (f) {
+          var li = el("li", "fonte " + f.classe, f.nome + " " + f.status);
+          if (f.erro) li.title = f.erro;
           listaFontes.appendChild(li);
         });
         situacao.appendChild(listaFontes);

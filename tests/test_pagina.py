@@ -58,3 +58,53 @@ def test_fixture_de_exemplo_tem_casos_de_borda():
     assert {v["nivel"] for v in vagas} >= {"estagio", "trainee", "junior"}
     assert {v["modelo"] for v in vagas} >= {"remoto", "hibrido", "presencial"}
     assert len({v["uf"] for v in vagas}) >= 4
+
+
+def rodar_node(script: str) -> str:
+    import shutil
+    import subprocess
+
+    import pytest
+
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node não está disponível")
+    saida = subprocess.run(
+        [node, "-e", script],
+        cwd=RAIZ,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=True,
+    )
+    return saida.stdout.strip()
+
+
+def test_rotulos_nao_leem_o_prototipo():
+    saida = rodar_node(
+        'const a = require("./docs/app.js");'
+        'console.log(JSON.stringify(['
+        'a.rotulo("nivel", "constructor"), a.rotulo("modelo", "toString"),'
+        'a.rotulo("area", "__proto__"), a.rotulo("nivel", "estagio"), a.rotulo("area", "ti")]));'
+    )
+    assert json.loads(saida) == [
+        "Nível não informado",
+        "Modelo não informado",
+        "__proto__",
+        "Estágio",
+        "TI",
+    ]
+
+
+def test_fontes_desativadas_aparecem_no_cabecalho():
+    saida = rodar_node(
+        'const a = require("./docs/app.js");'
+        'console.log(JSON.stringify(a.listarFontes({'
+        '"gupy": {"status": "ok"}, "frontendbr": {"status": "desativada"},'
+        '"backend-br": {"status": "falhou", "erro": "HTTP 503"}})));'
+    )
+    assert json.loads(saida) == [
+        {"nome": "backend-br", "status": "falhou", "classe": "fonte-falhou", "erro": "HTTP 503"},
+        {"nome": "frontendbr", "status": "desativada", "classe": "fonte-outra", "erro": None},
+        {"nome": "gupy", "status": "ok", "classe": "fonte-ok", "erro": None},
+    ]
