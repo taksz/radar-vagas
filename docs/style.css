@@ -604,7 +604,8 @@ select {
   font-size: 0.8125rem;
   font-weight: 700;
   vertical-align: 0.12em;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .vaga-nivel {

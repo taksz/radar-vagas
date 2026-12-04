@@ -108,3 +108,36 @@ def test_fontes_desativadas_aparecem_no_cabecalho():
         {"nome": "frontendbr", "status": "desativada", "classe": "fonte-outra", "erro": None},
         {"nome": "gupy", "status": "ok", "classe": "fonte-ok", "erro": None},
     ]
+
+
+def test_selo_nova_some_na_primeira_coleta():
+    saida = rodar_node(
+        'const a = require("./docs/app.js");'
+        'const desde = "2026-12-04";'
+        'console.log(JSON.stringify(['
+        'a.ehNova({vista_em: "2026-12-04"}, "2026-12-04", desde),'
+        'a.ehNova({vista_em: "2026-12-04"}, "2026-12-05", desde),'
+        'a.ehNova({vista_em: "2026-12-05"}, "2026-12-05", desde),'
+        'a.ehNova({vista_em: "2026-12-05", encerrada_em: "2026-12-05"}, "2026-12-05", desde),'
+        'a.ehNova({vista_em: "2026-12-04"}, "2026-12-04", null)]));'
+    )
+    assert json.loads(saida) == [False, False, True, False, True]
+
+
+def test_selo_nova_em_maiusculas_pelo_css():
+    css = ler("style.css")
+    bloco = re.search(r"\.selo-nova\s*\{([^}]*)\}", css).group(1)
+    assert "text-transform: uppercase" in bloco
+
+
+def test_data_curta_mostra_ano_so_fora_do_ano_corrente():
+    saida = rodar_node(
+        'const a = require("./docs/app.js");'
+        'console.log(JSON.stringify(['
+        'a.formatarDataCurta("2026-12-20", "2026-12-04"),'
+        'a.formatarDataCurta("2027-04-29", "2026-12-04"),'
+        'a.formatarDataCurta("2026-12-30", "2027-01-02"),'
+        'a.formatarDataCurta("2027-04-29", ""),'
+        'a.formatarDataCurta(null, "2026-12-04")]));'
+    )
+    assert json.loads(saida) == ["20/12", "29/04/2027", "30/12/2026", "29/04", ""]

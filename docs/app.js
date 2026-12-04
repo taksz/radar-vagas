@@ -87,6 +87,13 @@ function formatarData(iso, comAno) {
   return comAno ? dd + "/" + mm + "/" + p.ano : dd + "/" + mm;
 }
 
+/* DD/MM no ano corrente; DD/MM/AAAA quando a data cai em outro ano (ex.: prazo em 2027). */
+function formatarDataCurta(iso, hoje) {
+  var p = partesDaData(iso);
+  var h = partesDaData(hoje);
+  return formatarData(iso, !!p && !!h && p.ano !== h.ano);
+}
+
 function formatarAtualizacao(isoComHora) {
   /* "2026-12-04T08:17:42-03:00" já vem em Brasília: lê os campos sem converter fuso. */
   var m = /^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})/.exec(String(isoComHora || ""));
@@ -106,8 +113,10 @@ function diasEntre(isoA, isoB) {
   return Math.round((Date.UTC(b.ano, b.mes - 1, b.dia) - Date.UTC(a.ano, a.mes - 1, a.dia)) / 86400000);
 }
 
-function ehNova(vaga, hoje) {
+/* A primeira coleta (`desde`) é linha de base: as vagas dela não ganham o selo "Nova". */
+function ehNova(vaga, hoje, desde) {
   if (vaga.encerrada_em) return false;
+  if (desde && vaga.vista_em === desde) return false;
   var d = diasEntre(vaga.vista_em, hoje);
   return d >= 0 && d <= DIAS_DE_NOVA;
 }
@@ -233,6 +242,7 @@ if (typeof module !== "undefined" && module.exports) {
     listarFontes: listarFontes,
     estadoPadrao: estadoPadrao,
     formatarData: formatarData,
+    formatarDataCurta: formatarDataCurta,
     formatarAtualizacao: formatarAtualizacao,
     hojeEmBrasilia: hojeEmBrasilia,
     diasEntre: diasEntre,
@@ -296,6 +306,7 @@ if (typeof document !== "undefined") {
       var carregado = false;
       var estado = lerEstadoDaUrl(window.location.search);
       var hoje = hojeEmBrasilia(new Date());
+      var desde = null;
 
       /* Tema */
       function mostrarTema(tema) {
@@ -381,7 +392,7 @@ if (typeof document !== "undefined") {
       }
 
       function criarCartao(v) {
-        var nova = ehNova(v, hoje);
+        var nova = ehNova(v, hoje, desde);
         var item = el("li", "vaga");
         if (v.encerrada_em) item.classList.add("vaga-encerrada");
         if (nova) item.classList.add("vaga-nova");
@@ -415,7 +426,7 @@ if (typeof document !== "undefined") {
         function trecho(rotulo, iso, classe) {
           var s = el("span", classe || null);
           s.appendChild(document.createTextNode(rotulo + " "));
-          var t = el("time", null, formatarData(iso, false));
+          var t = el("time", null, formatarDataCurta(iso, hoje));
           t.setAttribute("datetime", partesDaData(iso).texto);
           s.appendChild(t);
           datas.appendChild(s);
@@ -571,6 +582,7 @@ if (typeof document !== "undefined") {
         .then(function (dados) {
           if (!dados || !Array.isArray(dados.vagas)) throw new Error("O arquivo de vagas não tem a lista de vagas.");
           vagas = dados.vagas.filter(function (v) { return v && typeof v === "object"; });
+          desde = typeof dados.desde === "string" ? dados.desde : null;
           carregado = true;
           mostrarCabecalho(dados);
           preencherUfs();
