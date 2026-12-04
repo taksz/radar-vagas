@@ -1,0 +1,201 @@
+[
+  {
+    "number": 12505,
+    "title": "[Remoto] CTO / Head de Tecnologia - Cofundador via Equity na Belluarah",
+    "html_url": "https://github.com/backend-br/vagas/issues/12505",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "Especialista"
+      },
+      {
+        "name": "verificada"
+      }
+    ],
+    "created_at": "2026-12-04T02:55:46Z"
+  },
+  {
+    "number": 12504,
+    "title": "[Valinhos/SP] Desenvolvedor(a) Full-stack .NET + React Sênior na Hause Tech",
+    "html_url": "https://github.com/backend-br/vagas/issues/12504",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Sênior"
+      },
+      {
+        "name": ".NET"
+      },
+      {
+        "name": "Presencial"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "ASP"
+      },
+      {
+        "name": "DDD"
+      },
+      {
+        "name": "C#"
+      },
+      {
+        "name": "Clean architecture"
+      },
+      {
+        "name": "verificada"
+      }
+    ],
+    "created_at": "2026-12-01T14:44:53Z"
+  },
+  {
+    "number": 12503,
+    "title": "[Remoto] Desenvolvedor(a) Back-end Pleno - Eloverde",
+    "html_url": "https://github.com/backend-br/vagas/issues/12503",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Pleno"
+      },
+      {
+        "name": "PHP"
+      },
+      {
+        "name": "TDD"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "MySQL"
+      },
+      {
+        "name": "Testes automatizados"
+      },
+      {
+        "name": "CI/CD"
+      },
+      {
+        "name": "Clean architecture"
+      },
+      {
+        "name": "Contrato"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "Laravel"
+      }
+    ],
+    "created_at": "2026-11-30T22:09:20Z"
+  },
+  {
+    "number": 12498,
+    "title": "[Remote] Founding Backend Engineer (AI-agent identity & audit trails) Senior - Alygn",
+    "html_url": "https://github.com/backend-br/vagas/issues/12498",
+    "labels": [
+      {
+        "name": "Sênior"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "PostgreSQL"
+      },
+      {
+        "name": "Git"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "verificada"
+      },
+      {
+        "name": "OpenTelemetry"
+      }
+    ],
+    "created_at": "2026-11-29T14:46:19Z"
+  },
+  {
+    "number": 12495,
+    "title": "[Remote] Product Engineer na JotPsych",
+    "html_url": "https://github.com/backend-br/vagas/issues/12495",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Sênior"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "Contrato"
+      },
+      {
+        "name": "verificada"
+      }
+    ],
+    "created_at": "2026-11-18T22:39:26Z"
+  },
+  {
+    "number": 12494,
+    "title": "[Remoto] Desenvolvedor(a) Backend Pleno - White Label e Plataforma - Mimix AI",
+    "html_url": "https://github.com/backend-br/vagas/issues/12494",
+    "labels": [
+      {
+        "name": "PJ"
+      },
+      {
+        "name": "Pleno"
+      },
+      {
+        "name": "Remoto"
+      },
+      {
+        "name": "verificada"
+      }
+    ],
+    "created_at": "2026-11-09T12:03:33Z"
+  },
+  {
+    "number": 99999,
+    "title": "Pull request de teste",
+    "html_url": "https://github.com/backend-br/vagas/pull/99999",
+    "labels": [],
+    "created_at": "2026-12-01T12:00:00Z",
+    "pull_request": {
+      "url": "https://api.github.com/repos/backend-br/vagas/pulls/99999"
+    }
+  }
+]
