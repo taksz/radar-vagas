@@ -158,3 +158,13 @@ def test_processar_fonte_classifica_filtra_e_monta_vaga():
     assert [v.id for v in r.vagas] == ["gupy:1", "gupy:2"]
     v = r.vagas[0]
     assert (v.fonte, v.nivel, v.areas, v.uf) == ("gupy", "estagio", ["dados"], "DF")
+
+
+def test_pagina_vem_do_config(raiz):
+    cfg = (raiz / "config.yml").read_text(encoding="utf-8")
+    (raiz / "config.yml").write_text(
+        cfg.replace("https://taksz.github.io/radar-vagas/", "https://exemplo.org/radar/"),
+        encoding="utf-8")
+    assert executar(raiz, None, agora=AGORA, adaptadores=ADAPTADORES_OK).codigo == 0
+    assert ler(raiz)["pagina"] == "https://exemplo.org/radar/"
+    assert "](https://exemplo.org/radar/)" in (raiz / "README.md").read_text(encoding="utf-8")

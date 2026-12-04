@@ -70,6 +70,7 @@ def executar(raiz: Path, cliente, seco: bool = False, agora: datetime | None = N
         readme.verificar(caminho_readme)
     except (ErroDeConfig, ErroDeHistorico, ErroDeReadme) as e:
         return _falha(e)
+    hist.pagina = config.pagina
 
     resultados = []
     for fonte in config.fontes:
