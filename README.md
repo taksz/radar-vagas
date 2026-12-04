@@ -82,7 +82,7 @@ config.yml ─► para cada fonte ativa (isolada: se uma falha, as outras seguem
 
 - Nada de login, de LinkedIn ou de Indeed: o projeto só lê dados públicos.
 - O `User-Agent` identifica o projeto (`radar-vagas/1.0 (+https://github.com/taksz/radar-vagas)`), sem e-mail.
-- Há uma pausa de 1,5 s entre requisições da mesma fonte, timeout de 20 s e uma única nova tentativa, só em timeout ou erro 5xx. Em HTTP 429 (ou 403 da API do GitHub) a fonte falha, sem insistir.
+- Há uma pausa de 1,5 s entre requisições (o mesmo cliente atende todas as fontes, então a pausa vale entre quaisquer duas requisições), timeout de 20 s e uma única nova tentativa, só em timeout, falha de conexão ou erro 5xx. Em HTTP 429 (ou 403 da API do GitHub) a fonte falha, sem insistir.
 - O volume é pequeno: algumas dezenas de requisições por dia.
 - Se o endpoint da Gupy mudar, o robô avisa em vez de gravar lixo: um campo obrigatório ausente ou uma busca que volta toda vazia marca a fonte como "falhou".
 
