@@ -1,11 +1,11 @@
 """Fonte Gupy: busca pública de vagas do portal."""
-from src.config import ConfigFonte
-from src.fontes.base import ErroDeContrato, ErroDeFonte
-from src.modelo import Candidata
-from src.normalizar import data_brasilia, modelo_gupy, uf
+from config import ConfigFonte
+from fontes.base import ErroDeContrato, ErroDeFonte
+from modelo import Candidata
+from normalizar import data_brasilia, modelo_gupy, uf
 
 URL = "https://portal.gupy.io/api/job-search/jobs"
-_OBRIGATORIOS = ("id", "name", "jobUrl", "type", "publishedDate", "workplaceType")
+_OBRIGATORIOS = ("id", "name", "jobUrl", "type", "publishedDate")
 
 
 def _texto(valor) -> str | None:
@@ -18,7 +18,7 @@ def _converter(item) -> Candidata:
     for nome in _OBRIGATORIOS:
         if item.get(nome) is None:
             raise ErroDeContrato(f"campo ausente: {nome}")
-    for nome in ("name", "jobUrl", "type", "publishedDate", "workplaceType"):
+    for nome in ("name", "jobUrl", "type", "publishedDate"):
         if not isinstance(item[nome], str):
             raise ErroDeContrato(f"tipo inesperado: {nome}")
     if not isinstance(item["id"], (int, str)) or isinstance(item["id"], bool):
@@ -31,7 +31,7 @@ def _converter(item) -> Candidata:
         empresa=_texto(item.get("careerPageName")),
         cidade=cidade,
         uf=uf(_texto(item.get("state")), cidade),
-        modelo=modelo_gupy(item["workplaceType"]),
+        modelo=modelo_gupy(_texto(item.get("workplaceType"))),
         publicada_em=data_brasilia(item["publishedDate"]),
         prazo=data_brasilia(_texto(item.get("applicationDeadline"))),
         tipo_gupy=item["type"],

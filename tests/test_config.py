@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from src.config import Config, ErroDeConfig, carregar
+from config import Config, ErroDeConfig, carregar
 
 RAIZ = Path(__file__).resolve().parent.parent
 

@@ -1,8 +1,8 @@
 """Inferência de nível e áreas de uma vaga candidata."""
 import re
 
-from src.modelo import AREAS, Candidata
-from src.normalizar import sem_acento
+from modelo import AREAS, Candidata
+from normalizar import sem_acento
 
 
 def _contem(texto: str, termo: str) -> bool:

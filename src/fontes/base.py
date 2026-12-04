@@ -1,7 +1,7 @@
 """Tipos comuns às fontes de vagas."""
 from dataclasses import dataclass, field
 
-from src.modelo import Vaga
+from modelo import Vaga
 
 
 class ErroDeFonte(Exception):

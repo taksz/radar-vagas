@@ -1,5 +1,5 @@
-from src.config import ConfigFonte, Filtros
-from src.filtrar import passa
+from config import ConfigFonte, Filtros
+from filtrar import passa
 
 
 def filtros(nao_informado=False):

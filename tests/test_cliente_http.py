@@ -1,8 +1,8 @@
 import pytest
 import requests
 
-from src.cliente_http import USER_AGENT, ClienteHttp
-from src.fontes.base import ErroDeContrato, ErroDeFonte
+from cliente_http import USER_AGENT, ClienteHttp
+from fontes.base import ErroDeContrato, ErroDeFonte
 
 
 class RespostaFalsa:

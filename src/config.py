@@ -4,7 +4,7 @@ from pathlib import Path
 
 import yaml
 
-from src.modelo import NIVEIS
+from modelo import NIVEIS
 
 TIPOS_DE_FONTE = ("gupy", "github_issues")
 

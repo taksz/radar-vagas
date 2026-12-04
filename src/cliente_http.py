@@ -4,7 +4,7 @@ from typing import Any
 
 import requests
 
-from src.fontes.base import ErroDeContrato, ErroDeFonte
+from fontes.base import ErroDeContrato, ErroDeFonte
 
 USER_AGENT = "radar-vagas/1.0 (+https://github.com/taksz/radar-vagas)"
 

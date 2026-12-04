@@ -1,7 +1,7 @@
 import pytest
 
-from src.classificar import areas, nivel
-from src.modelo import Candidata
+from classificar import areas, nivel
+from modelo import Candidata
 
 EXCLUIR = ["senior", "pleno", "especialista", "coordenador", "gerente", "lead", "staff", "aprendiz"]
 AREAS = {

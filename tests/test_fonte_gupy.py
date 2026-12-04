@@ -3,11 +3,11 @@ from pathlib import Path
 
 import pytest
 
-from src.cliente_http import ClienteHttp
-from src.config import ConfigFonte
-from src.fontes import gupy
-from src.fontes.base import ErroDeContrato, ErroDeFonte
-from src.modelo import Candidata
+from cliente_http import ClienteHttp
+from config import ConfigFonte
+from fontes import gupy
+from fontes.base import ErroDeContrato, ErroDeFonte
+from modelo import Candidata
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "gupy_estagio_dados.json"
 
@@ -37,8 +37,9 @@ def test_contrato_fixture():
     assert len(dados) == 8
     for x in dados:
         assert isinstance(x["id"], (int, str))
-        for nome in ("name", "jobUrl", "type", "publishedDate", "workplaceType"):
+        for nome in ("name", "jobUrl", "type", "publishedDate"):
             assert isinstance(x[nome], str), nome
+        assert isinstance(x.get("workplaceType"), (str, type(None)))
 
 
 def test_coletar_converte(cliente_falso):
@@ -65,6 +66,14 @@ def test_campos_nulos(cliente_falso):
     assert c.uf is None and c.cidade is None
     assert c.empresa is None
     assert c.prazo is None
+
+
+def test_sem_workplace_type_vira_nao_informado(cliente_falso):
+    sem = item(1)
+    del sem["workplaceType"]
+    cliente = cliente_falso({chave("t", 0): {"data": [sem, item(2, workplaceType=None)]}})
+    candidatas = gupy.coletar(cliente, fonte(["t"]))
+    assert [c.modelo for c in candidatas] == ["nao_informado", "nao_informado"]
 
 
 def test_campos_vazios_viram_nulos(cliente_falso):

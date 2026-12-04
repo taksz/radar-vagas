@@ -1,5 +1,5 @@
 """Decide se uma vaga já classificada entra no resultado."""
-from src.config import ConfigFonte, Filtros
+from config import ConfigFonte, Filtros
 
 
 def passa(nivel: str, areas: list[str], filtros: Filtros, fonte: ConfigFonte) -> bool:
