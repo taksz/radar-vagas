@@ -7,6 +7,8 @@ import yaml
 from modelo import NIVEIS
 
 TIPOS_DE_FONTE = ("gupy", "github_issues")
+CHAVES_DE_FOCO = ("workplaceType", "state")
+TERMOS_FOCADOS_PADRAO = ("estagio", "junior", "trainee")
 
 
 class ErroDeConfig(Exception):
@@ -21,6 +23,8 @@ class ConfigFonte:
     termos: list[str] = field(default_factory=list)
     por_pagina: int = 100
     max_paginas: int = 2
+    termos_focados: list[str] = field(default_factory=list)
+    focos: list[dict[str, str]] = field(default_factory=list)
     repo: str | None = None
     aceitar_nivel_nao_informado: bool | None = None  # None = usa o global
 
@@ -67,6 +71,22 @@ def _booleano(valor, chave: str) -> bool:
     return valor
 
 
+def _focos(valor, chave: str) -> list[dict[str, str]]:
+    if not isinstance(valor, list):
+        raise ErroDeConfig(f"'{chave}' deve ser uma lista, veio: {valor!r}")
+    focos = []
+    for i, foco in enumerate(valor):
+        foco = _dicionario(foco, f"{chave}[{i}]")
+        for k, v in foco.items():
+            if k not in CHAVES_DE_FOCO:
+                raise ErroDeConfig(
+                    f"'{chave}[{i}]' tem chave inválida: {k!r} (use {', '.join(CHAVES_DE_FOCO)})")
+            if not isinstance(v, str) or not v.strip():
+                raise ErroDeConfig(f"'{chave}[{i}].{k}' deve ser um texto não vazio, veio: {v!r}")
+        focos.append(dict(foco))
+    return focos
+
+
 def _fonte(nome: str, bruto) -> ConfigFonte:
     chave = f"fontes.{nome}"
     dados = _dicionario(bruto, chave)
@@ -80,6 +100,11 @@ def _fonte(nome: str, bruto) -> ConfigFonte:
         if not termos:
             raise ErroDeConfig(f"'{chave}.termos' é obrigatório para fonte do tipo gupy")
         fonte.termos = _lista_de_textos(termos, f"{chave}.termos")
+        if dados.get("focos") is not None:
+            fonte.focos = _focos(dados["focos"], f"{chave}.focos")
+            fonte.termos_focados = list(TERMOS_FOCADOS_PADRAO)
+        if dados.get("termos_focados") is not None:
+            fonte.termos_focados = _lista_de_textos(dados["termos_focados"], f"{chave}.termos_focados")
     else:
         repo = dados.get("repo")
         if not isinstance(repo, str) or not repo.strip():

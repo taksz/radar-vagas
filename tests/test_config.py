@@ -78,3 +78,34 @@ def test_config_override_por_fonte(tmp_path):
 def test_config_defaults_de_historico_e_readme(tmp_path):
     cfg = carregar(_escrever(tmp_path, _com_fontes("  a: {tipo: github_issues, repo: x/y}")))
     assert (cfg.ausencias_para_encerrar, cfg.falhas_para_alertar, cfg.max_novas) == (3, 3, 15)
+
+
+def _gupy(extra: str) -> str:
+    return _com_fontes("  g:\n    tipo: gupy\n    termos: [a]\n" + extra)
+
+
+def test_config_focos_do_repo():
+    cfg = carregar(RAIZ / "config.yml")
+    g = next(f for f in cfg.fontes if f.tipo == "gupy")
+    assert g.termos_focados == ["estagio", "junior", "trainee"]
+    assert g.focos == [{"workplaceType": "remote"}, {"state": "Distrito Federal"}]
+
+
+@pytest.mark.parametrize("foco", ["{cidade: X}", "{state: ''}", "{state: 3}", "[a]"])
+def test_config_foco_chave_invalida(tmp_path, foco):
+    with pytest.raises(ErroDeConfig) as erro:
+        carregar(_escrever(tmp_path, _gupy(f"    focos:\n      - {foco}\n")))
+    if "cidade" in foco:
+        assert "cidade" in str(erro.value)
+
+
+def test_config_focos_sem_termos_usa_padrao(tmp_path):
+    cfg = carregar(_escrever(tmp_path, _gupy("    focos:\n      - {workplaceType: remote}\n")))
+    assert cfg.fontes[0].termos_focados == ["estagio", "junior", "trainee"]
+    assert cfg.fontes[0].focos == [{"workplaceType": "remote"}]
+
+
+def test_config_termos_focados_sem_focos(tmp_path):
+    cfg = carregar(_escrever(tmp_path, _gupy("    termos_focados: [x]\n")))
+    assert cfg.fontes[0].termos_focados == ["x"]
+    assert cfg.fontes[0].focos == []

@@ -11,6 +11,11 @@ fontes:
              estagio analista de dados, estagio desenvolvimento, junior dados, junior python]
     por_pagina: 100
     max_paginas: 2
+    # Buscas extras com filtro da própria Gupy, para não perder vagas remotas e do DF
+    termos_focados: [estagio, junior, trainee]
+    focos:
+      - { workplaceType: remote }
+      - { state: Distrito Federal }
   backend-br: { tipo: github_issues, repo: backend-br/vagas, ativa: true }
   qa-brasil:  { tipo: github_issues, repo: qa-brasil/vagas, ativa: true }
   # prontas, mas desativadas (fora do foco)

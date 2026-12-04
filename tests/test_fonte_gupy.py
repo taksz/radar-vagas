@@ -139,3 +139,67 @@ def test_gupy_ao_vivo():
     candidatas = gupy.coletar(ClienteHttp(), fonte(["estagio dados"], max_paginas=1))
     assert len(candidatas) >= 1
     assert all(c.id_original and c.titulo and c.link for c in candidatas)
+
+
+def chave_focada(termo, offset, foco, por_pagina=100):
+    params = {"jobName": termo, "limit": por_pagina, "offset": offset, **foco}
+    return (gupy.URL, frozenset(params.items()))
+
+
+REMOTO = {"workplaceType": "remote"}
+DF = {"state": "Distrito Federal"}
+
+
+def fonte_focada(focos=(REMOTO, DF), termos_focados=("x", "y")):
+    f = fonte(["t"])
+    f.focos = [dict(x) for x in focos]
+    f.termos_focados = list(termos_focados)
+    return f
+
+
+def test_buscas_focadas_params(cliente_falso):
+    respostas = {chave("t", 0): {"data": [item(1)]}}
+    for foco in (REMOTO, DF):
+        for termo in ("x", "y"):
+            respostas[chave_focada(termo, 0, foco)] = {"data": [item(10)]}
+    cliente = cliente_falso(respostas)
+    gupy.coletar(cliente, fonte_focada())
+    assert len(cliente.chamadas) == 5
+    focadas = [c[1] for c in cliente.chamadas[1:]]
+    assert [p["jobName"] for p in focadas] == ["x", "y", "x", "y"]
+    assert all(p.get("workplaceType") == "remote" for p in focadas[:2])
+    assert all(p.get("state") == "Distrito Federal" for p in focadas[2:])
+
+
+def test_focada_dedupe_com_comum(cliente_falso):
+    cliente = cliente_falso({
+        chave("t", 0): {"data": [item(1, name="Comum")]},
+        chave_focada("x", 0, REMOTO): {"data": [item(1, name="Focada")]},
+    })
+    candidatas = gupy.coletar(cliente, fonte_focada([REMOTO], ["x"]))
+    assert [c.titulo for c in candidatas] == ["Comum"]
+
+
+def test_focos_vazios_nao_disparam_alerta(cliente_falso):
+    cliente = cliente_falso({
+        chave("t", 0): {"data": [item(1)]},
+        chave_focada("x", 0, DF): {"data": []},
+    })
+    assert len(gupy.coletar(cliente, fonte_focada([DF], ["x"]))) == 1
+
+
+def test_focada_nao_salva_termos_comuns_vazios(cliente_falso):
+    cliente = cliente_falso({
+        chave("t", 0): {"data": []},
+        chave_focada("x", 0, DF): {"data": [item(1)]},
+    })
+    with pytest.raises(ErroDeFonte):
+        gupy.coletar(cliente, fonte_focada([DF], ["x"]))
+
+
+def test_sem_focos_comportamento_igual(cliente_falso):
+    cliente = cliente_falso({chave("t", 0): {"data": [item(1)]}})
+    f = fonte(["t"])
+    f.termos_focados = ["x"]
+    gupy.coletar(cliente, f)
+    assert len(cliente.chamadas) == 1
