@@ -69,3 +69,19 @@ def test_ultimos_7():
     assert r.ultimos_7[1] == ("2026-12-03", 0, 1)
     assert r.ultimos_7[2] == ("2026-12-02", 1, 0)
     assert r.ultimos_7[6] == ("2026-11-28", 1, 0)
+
+
+def test_falharam_em_ordem_alfabetica():
+    fontes = {"zeta": {"status": "falhou"}, "alfa": {"status": "falhou"},
+              "meio": {"status": "ok"}, "beta": {"status": "falhou"}}
+    assert calcular(hist([], fontes=fontes), "2026-12-04").falharam == ["alfa", "beta", "zeta"]
+
+
+def test_vaga_que_chega_vencida_nao_conta_como_nova():
+    vencida = vaga("v", encerrada_em="2026-12-04")
+    vencida.prazo = "2026-12-01"
+    encerrada_sem_prazo = vaga("s", encerrada_em="2026-12-04")
+    r = calcular(hist([vencida, encerrada_sem_prazo, vaga("a")]), "2026-12-04")
+    assert sorted(v.id for v in r.novas) == ["a", "s"]
+    assert r.ultimos_7[0] == ("2026-12-04", 2, 2)
+    assert r.encerradas_hoje == 2

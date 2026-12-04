@@ -75,6 +75,10 @@ def _entrada_fonte(hist: Historico, nome: str) -> dict:
     }
 
 
+def prazo_vencido(v: Vaga, dia: str) -> bool:
+    return bool(v.prazo) and v.prazo < dia
+
+
 def _mesclar_ok(hist: Historico, r: ResultadoFonte, hoje: str, limite: int) -> None:
     encontrados: set[str] = set()
     for v in r.vagas:
@@ -83,13 +87,17 @@ def _mesclar_ok(hist: Historico, r: ResultadoFonte, hoje: str, limite: int) -> N
         encontrados.add(v.id)
         atual = hist.vagas.get(v.id)
         if atual is None:
+            # Vaga que já chega vencida entra encerrada no mesmo dia (não conta como nova).
             v.vista_em = hoje
             v.ausencias = 0
-            v.encerrada_em = None
+            v.encerrada_em = hoje if prazo_vencido(v, hoje) else None
             hist.vagas[v.id] = v
             continue
         for campo in CAMPOS_DESCRITIVOS:
             setattr(atual, campo, getattr(v, campo))
+        if atual.encerrada_em and prazo_vencido(atual, hoje):
+            # A fonte ainda lista a vaga, mas o prazo venceu: segue encerrada na data original.
+            continue
         atual.ausencias = 0
         atual.encerrada_em = None
     for v in hist.vagas.values():
@@ -114,8 +122,14 @@ def mesclar(hist: Historico, resultados: list[ResultadoFonte], hoje: str,
         else:
             entrada.update(status="desativada", coletadas=0, erro=None, falhas_seguidas=0)
         hist.fontes[r.nome] = {c: entrada[c] for c in CAMPOS_FONTE}
+    vieram = {r.nome for r in resultados}
+    for nome in hist.fontes:
+        if nome not in vieram:
+            # Fonte removida do config: aparece como desativada e as vagas ficam congeladas.
+            hist.fontes[nome].update(status="desativada", coletadas=0, erro=None,
+                                     falhas_seguidas=0)
     for v in hist.vagas.values():
-        if not v.encerrada_em and v.prazo and v.prazo < hoje:
+        if not v.encerrada_em and prazo_vencido(v, hoje):
             v.encerrada_em = hoje
     hist.desde = hist.desde or hoje
     hist.atualizado_em = agora_iso
