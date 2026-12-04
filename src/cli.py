@@ -1,6 +1,7 @@
 """Linha de comando: coletar, readme, mensagem."""
 import argparse
 import sys
+import traceback
 from pathlib import Path
 
 import coleta
@@ -45,6 +46,14 @@ def main(argv: list[str] | None = None, raiz: Path | None = None, cliente=None,
          agora=None, adaptadores=None) -> int:
     args = _parser().parse_args(argv)
     raiz = Path(raiz) if raiz else RAIZ
+    try:
+        return _executar(args, raiz, cliente, agora, adaptadores)
+    except Exception:  # erro inesperado: mostra o traceback e sai com 2, como os erros previstos
+        traceback.print_exc()
+        return 2
+
+
+def _executar(args, raiz: Path, cliente, agora, adaptadores) -> int:
     if args.comando == "coletar":
         exec_ = coleta.executar(raiz, cliente or ClienteHttp(), seco=args.seco, agora=agora,
                                 adaptadores=adaptadores)

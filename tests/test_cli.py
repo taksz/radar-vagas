@@ -68,3 +68,19 @@ def test_cli_config_invalido_codigo_2(raiz):
     (raiz / "config.yml").write_text("fontes: 3\n", encoding="utf-8")
     assert cli.main(["readme"], raiz=raiz) == 2
     assert cli.main(["coletar"], raiz=raiz, cliente=ClienteProibido(), adaptadores=ADAPTADORES_OK) == 2
+
+
+def test_cli_excecao_inesperada_traceback_e_codigo_2(raiz, capsys):
+    (raiz / "docs" / "dados" / "vagas.json").write_text(
+        json.dumps({"versao": 1, "atualizado_em": None, "desde": None, "pagina": "x",
+                    "fontes": {}, "vagas": [{"id": "gupy:999", "fonte": "gupy", "titulo": "t",
+                                             "empresa": None, "cidade": None, "uf": None,
+                                             "modelo": None, "nivel": "estagio", "areas": [],
+                                             "link": "https://x", "publicada_em": None,
+                                             "prazo": 5}]}), encoding="utf-8")
+    codigo = cli.main(["coletar"], raiz=raiz, cliente=ClienteProibido(), agora=AGORA,
+                      adaptadores=ADAPTADORES_OK)
+    assert codigo == 2
+    err = capsys.readouterr().err
+    assert "Traceback" in err and "TypeError" in err
+
