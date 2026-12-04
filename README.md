@@ -32,7 +32,7 @@ Primeira coleta: 60 vagas abertas — veja todas na página.
 
 | Dia | Novas | Encerradas |
 |---|---|---|
-| 04/12 | 61 | 1 |
+| 04/12 | linha de base | — |
 | 03/12 | 0 | 0 |
 | 02/12 | 0 | 0 |
 | 01/12 | 0 | 0 |
