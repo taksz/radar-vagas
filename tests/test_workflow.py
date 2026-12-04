@@ -45,9 +45,14 @@ def test_permissoes():
     wf = _carregar()
     assert wf["permissions"] == {"contents": "read"}
     assert wf["jobs"]["coletar"]["permissions"]["contents"] == "write"
-    pub = wf["jobs"]["publicar"]["permissions"]
-    assert pub["pages"] == "write"
-    assert pub["id-token"] == "write"
+    # permissões do job substituem as do topo: sem contents: read o checkout falha
+    assert wf["jobs"]["publicar"]["permissions"] == {
+        "contents": "read", "pages": "write", "id-token": "write"}
+
+
+def test_testes_exigem_cobertura_minima():
+    corpo = _passos_texto(_carregar()["jobs"]["testes"])
+    assert "--cov=src" in corpo and "--cov-fail-under=90" in corpo
 
 
 def test_coleta_depende_dos_testes():
