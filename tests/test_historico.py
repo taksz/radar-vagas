@@ -1,0 +1,231 @@
+import json
+from pathlib import Path
+
+import pytest
+
+from fontes.base import ResultadoFonte
+from historico import ErroDeHistorico, Historico, carregar, mesclar, salvar
+from modelo import Vaga
+
+
+def vaga(id="gupy:1", fonte="gupy", titulo="Estágio em Dados", **extra) -> Vaga:
+    base = dict(
+        id=id, fonte=fonte, titulo=titulo, empresa="Acme", cidade="Brasília",
+        uf="DF", modelo="remoto", nivel="estagio", areas=["dados"],
+        link="https://exemplo.com/1", publicada_em="2026-12-01",
+    )
+    base.update(extra)
+    return Vaga(**base)
+
+
+def ok(nome="gupy", vagas=None) -> ResultadoFonte:
+    vagas = vagas or []
+    return ResultadoFonte(nome=nome, status="ok", vagas=vagas, coletadas=len(vagas))
+
+
+def vazio() -> Historico:
+    return Historico(versao=1, atualizado_em=None, desde=None,
+                     pagina="https://taksz.github.io/radar-vagas/", fontes={}, vagas={})
+
+
+def rodar(hist, resultados, dia, n=3):
+    mesclar(hist, resultados, dia, f"{dia}T08:00:00-03:00", n)
+
+
+def test_vaga_nova_recebe_vista_em_hoje():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    v = h.vagas["gupy:1"]
+    assert (v.vista_em, v.ausencias, v.encerrada_em) == ("2026-12-04", 0, None)
+    assert h.atualizado_em == "2026-12-04T08:00:00-03:00"
+
+
+def test_vaga_existente_atualiza_descritivos_e_mantem_vista_em():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    rodar(h, [ok(vagas=[vaga(titulo="Estágio em Dados II", prazo="2027-01-10")])], "2026-12-05")
+    v = h.vagas["gupy:1"]
+    assert v.titulo == "Estágio em Dados II"
+    assert v.prazo == "2027-01-10"
+    assert v.vista_em == "2026-12-04"
+
+
+def test_mesma_vaga_dia_seguinte_nao_e_nova():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga(), vaga()])], "2026-12-04")
+    assert len(h.vagas) == 1
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-05")
+    assert len(h.vagas) == 1
+    assert h.vagas["gupy:1"].vista_em == "2026-12-04"
+
+
+def test_ids_repetidos_na_fonte_primeiro_vence():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga(titulo="A"), vaga(titulo="B")])], "2026-12-04")
+    assert h.vagas["gupy:1"].titulo == "A"
+
+
+def test_ausencia_so_com_fonte_ok():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    rodar(h, [ResultadoFonte(nome="gupy", status="falhou", erro="HTTP 503")], "2026-12-05")
+    assert h.vagas["gupy:1"].ausencias == 0
+    rodar(h, [ok()], "2026-12-06")
+    assert h.vagas["gupy:1"].ausencias == 1
+
+
+def test_encerra_na_terceira_ausencia():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    rodar(h, [ok()], "2026-12-05")
+    rodar(h, [ok()], "2026-12-06")
+    assert h.vagas["gupy:1"].encerrada_em is None
+    rodar(h, [ok()], "2026-12-07")
+    v = h.vagas["gupy:1"]
+    assert v.ausencias == 3
+    assert v.encerrada_em == "2026-12-07"
+
+
+def test_vaga_encerrada_nao_acumula_ausencias_nem_muda_data():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    for dia in ("05", "06", "07", "08"):
+        rodar(h, [ok()], f"2026-12-{dia}")
+    v = h.vagas["gupy:1"]
+    assert v.encerrada_em == "2026-12-07"
+    assert v.ausencias == 3
+
+
+def test_prazo_vencido_encerra_na_hora():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga(prazo="2026-12-03")])], "2026-12-04")
+    assert h.vagas["gupy:1"].encerrada_em == "2026-12-04"
+
+
+def test_prazo_vencido_encerra_mesmo_com_fonte_falhando():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga(prazo="2026-12-05")])], "2026-12-04")
+    rodar(h, [ResultadoFonte(nome="gupy", status="falhou", erro="x")], "2026-12-06")
+    assert h.vagas["gupy:1"].encerrada_em == "2026-12-06"
+
+
+def test_prazo_no_dia_ainda_vale():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga(prazo="2026-12-04")])], "2026-12-04")
+    assert h.vagas["gupy:1"].encerrada_em is None
+
+
+def test_reabertura_zera_e_mantem_vista_em():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    for dia in ("05", "06", "07"):
+        rodar(h, [ok()], f"2026-12-{dia}")
+    assert h.vagas["gupy:1"].encerrada_em == "2026-12-07"
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-08")
+    v = h.vagas["gupy:1"]
+    assert (v.encerrada_em, v.ausencias, v.vista_em) == (None, 0, "2026-12-04")
+
+
+def test_fonte_desativada_congela_vagas():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    for dia in ("05", "06", "07", "08"):
+        rodar(h, [ResultadoFonte(nome="gupy", status="desativada")], f"2026-12-{dia}")
+    v = h.vagas["gupy:1"]
+    assert (v.ausencias, v.encerrada_em) == (0, None)
+    assert h.fontes["gupy"] == {"status": "desativada", "coletadas": 0, "erro": None,
+                                "ultima_ok": "2026-12-04", "falhas_seguidas": 0}
+
+
+def test_fonte_fora_dos_resultados_fica_congelada():
+    h = vazio()
+    rodar(h, [ok("a", [vaga("a:1", "a")]), ok("b", [vaga("b:1", "b")])], "2026-12-04")
+    for dia in ("05", "06", "07"):
+        rodar(h, [ok("a", [vaga("a:1", "a")])], f"2026-12-{dia}")
+    assert h.vagas["b:1"].ausencias == 0
+    assert h.vagas["b:1"].encerrada_em is None
+
+
+def test_status_fonte_ok_e_falha():
+    h = vazio()
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-04")
+    assert h.fontes["gupy"] == {"status": "ok", "coletadas": 1, "erro": None,
+                                "ultima_ok": "2026-12-04", "falhas_seguidas": 0}
+    falha = ResultadoFonte(nome="gupy", status="falhou", erro="HTTP 503")
+    rodar(h, [falha], "2026-12-05")
+    rodar(h, [falha], "2026-12-06")
+    assert h.fontes["gupy"] == {"status": "falhou", "coletadas": 0, "erro": "HTTP 503",
+                                "ultima_ok": "2026-12-04", "falhas_seguidas": 2}
+    rodar(h, [ok(vagas=[vaga()])], "2026-12-07")
+    assert h.fontes["gupy"] == {"status": "ok", "coletadas": 1, "erro": None,
+                                "ultima_ok": "2026-12-07", "falhas_seguidas": 0}
+
+
+def test_fonte_nova_que_falha_comeca_sem_ultima_ok():
+    h = vazio()
+    rodar(h, [ResultadoFonte(nome="x", status="falhou", erro="HTTP 500")], "2026-12-04")
+    assert h.fontes["x"]["ultima_ok"] is None
+    assert h.fontes["x"]["falhas_seguidas"] == 1
+
+
+def test_desde_fica_na_primeira_data():
+    h = vazio()
+    rodar(h, [ok()], "2026-12-04")
+    rodar(h, [ok()], "2026-12-05")
+    assert h.desde == "2026-12-04"
+
+
+def test_carregar_ausente_vazio(tmp_path):
+    h = carregar(tmp_path / "nao-existe.json")
+    assert h.versao == 1 and h.vagas == {} and h.fontes == {}
+    assert h.desde is None and h.atualizado_em is None
+    assert h.pagina == "https://taksz.github.io/radar-vagas/"
+
+
+def test_carregar_corrompido_erro(tmp_path):
+    p = tmp_path / "vagas.json"
+    p.write_text("{lixo", encoding="utf-8")
+    with pytest.raises(ErroDeHistorico):
+        carregar(p)
+    assert p.read_text(encoding="utf-8") == "{lixo"
+
+
+@pytest.mark.parametrize("conteudo", [
+    "[]",
+    '{"vagas": {}}',
+    '{"fontes": []}',
+    '{"vagas": [{"titulo": "sem id"}]}',
+    '{"vagas": [3]}',
+])
+def test_carregar_estrutura_errada_erro(tmp_path, conteudo):
+    p = tmp_path / "vagas.json"
+    p.write_text(conteudo, encoding="utf-8")
+    with pytest.raises(ErroDeHistorico):
+        carregar(p)
+    assert p.read_text(encoding="utf-8") == conteudo
+
+
+def test_salvar_estavel(tmp_path):
+    h = vazio()
+    rodar(h, [ok("b", [vaga("b:2", "b", titulo="Estágio em Automação")]),
+              ok("a", [vaga("a:1", "a")])], "2026-12-04")
+    p = tmp_path / "vagas.json"
+    salvar(h, p)
+    primeiro = p.read_bytes()
+    salvar(carregar(p), p)
+    assert p.read_bytes() == primeiro
+    texto = primeiro.decode("utf-8")
+    assert texto.endswith("}\n") and "\r" not in texto
+    assert "Automação" in texto and "\\u" not in texto
+    dados = json.loads(texto)
+    assert list(dados) == ["versao", "atualizado_em", "desde", "pagina", "fontes", "vagas"]
+    assert [v["id"] for v in dados["vagas"]] == ["a:1", "b:2"]
+    assert list(dados["fontes"]) == ["a", "b"]
+    assert list(dados["fontes"]["a"]) == ["status", "coletadas", "erro", "ultima_ok", "falhas_seguidas"]
+    assert not list(tmp_path.glob("*.tmp"))
+
+
+def test_carrega_arquivo_de_fabrica():
+    p = Path(__file__).resolve().parent.parent / "docs" / "dados" / "vagas.json"
+    h = carregar(p)
+    assert h.vagas == {} and h.desde is None
