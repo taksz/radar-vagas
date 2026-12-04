@@ -61,7 +61,15 @@ def test_coletar_qa_brasil(cliente_falso, monkeypatch):
     itens = carregar("github_qa_brasil.json")
     cliente = cliente_com(cliente_falso, itens, "qa-brasil/vagas")
     candidatas = github_issues.coletar(cliente, fonte("qa-brasil/vagas", "qa-brasil"))
-    assert len(candidatas) == len(itens)
+    assert len(candidatas) == len(itens) == 3
+    primeira = candidatas[0]
+    assert primeira.id_original == "1286"
+    assert primeira.titulo == "[São Paulo] Software QA Manager na Proativa RH"
+    assert primeira.link == itens[0]["html_url"]
+    assert (primeira.cidade, primeira.uf, primeira.empresa) == ("São Paulo", "SP", "Proativa RH")
+    assert primeira.modelo == "remoto"
+    assert primeira.labels == [l["name"] for l in itens[0]["labels"]]
+    assert "Sênior" in primeira.labels
 
 
 @pytest.mark.parametrize("token, esperado", [("abc123", "Bearer abc123"), (None, None), ("", None)])
