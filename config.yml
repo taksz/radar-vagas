@@ -1,0 +1,42 @@
+# Página pública gerada a partir dos dados coletados
+pagina: https://taksz.github.io/radar-vagas/
+
+# Fontes de vagas; cada uma tem um adaptador em src/fontes/
+fontes:
+  gupy:
+    tipo: gupy
+    ativa: true
+    # termos de busca, sem acento
+    termos: [estagio dados, estagio python, estagio automacao, estagio ti,
+             estagio analista de dados, estagio desenvolvimento, junior dados, junior python]
+    por_pagina: 100
+    max_paginas: 2
+  backend-br: { tipo: github_issues, repo: backend-br/vagas, ativa: true }
+  qa-brasil:  { tipo: github_issues, repo: qa-brasil/vagas, ativa: true }
+  # prontas, mas desativadas (fora do foco)
+  frontendbr: { tipo: github_issues, repo: frontendbr/vagas, ativa: false }
+  react-brasil: { tipo: github_issues, repo: react-brasil/vagas, ativa: false }
+  dotnetdevbr: { tipo: github_issues, repo: dotnetdevbr/vagas, ativa: false }
+
+# Regras para decidir quais vagas entram
+filtros:
+  niveis: [estagio, trainee, junior]
+  aceitar_nivel_nao_informado: false
+  # títulos com estas palavras são descartados
+  excluir_titulos: [senior, pleno, especialista, coordenador, gerente, lead, staff, aprendiz]
+  # a vaga precisa citar ao menos uma palavra de alguma área
+  areas:
+    dados: [dados, data, bi, power bi, analytics, sql, etl]
+    automacao: [automacao, rpa, automation]
+    python: [python, django, fastapi, flask, pandas]
+    ti: [ti, tecnologia da informacao, suporte, infraestrutura, redes, help desk, sistemas,
+         desenvolvimento, desenvolvedor, programacao, software]
+
+# Controle do histórico de vagas
+historico:
+  ausencias_para_encerrar: 3   # coletas seguidas sem ver a vaga até marcá-la como encerrada
+  falhas_para_alertar: 3       # falhas seguidas de uma fonte até avisar
+
+# Bloco automático do README
+readme:
+  max_novas: 15
