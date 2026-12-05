@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T16:43:51-03:00",
+  "atualizado_em": "2026-12-04T22:10:48-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -27,7 +27,7 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 172,
+      "coletadas": 167,
       "erro": null,
       "ultima_ok": "2026-12-04",
       "falhas_seguidas": 0
