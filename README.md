@@ -24,33 +24,38 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 06/12/2026 às 16:16 · 61 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 07/12/2026 às 21:31 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (0):**
+**Novas hoje (4):**
 
-Nenhuma vaga nova hoje.
+| Vaga | Empresa | Local | Modelo | Nível | Fonte |
+|---|---|---|---|---|---|
+| [BR - Estágio em Engenharia Automação Industrial](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI2NTAyOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Brasal | Taguatinga/DF | presencial | estagio | gupy |
+| [Estágio de Engenharia de Dados - Business Solutions](https://franq.gupy.io/job/eyJqb2JJZCI6MTI5OTkzNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Franq | Florianópolis/SC | presencial | estagio | gupy |
+| [Estágio em TI - Rio de Janeiro (Híbrido)](https://saudepasa.gupy.io/job/eyJqb2JJZCI6MTI5OTY0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Saúde PASA | Rio de Janeiro/RJ | hibrido | estagio | gupy |
+| [Estágio - Infraestrutura TI](https://vagasagis.gupy.io/job/eyJqb2JJZCI6MTI4MDU1MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Agis Distribuição | Campinas/SP | presencial | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 07/12 | 4 | 0 |
 | 06/12 | 0 | 1 |
 | 05/12 | 0 | 0 |
 | 04/12 | linha de base | — |
 | 03/12 | 0 | 0 |
 | 02/12 | 0 | 0 |
 | 01/12 | 0 | 0 |
-| 30/11 | 0 | 0 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 1 | 33 | 06/12 |
+| backend-br | ok | 1 | 33 | 07/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 60 | 167 | 06/12 |
-| qa-brasil | ok | 0 | 2 | 06/12 |
+| gupy | ok | 64 | 165 | 07/12 |
+| qa-brasil | ok | 0 | 2 | 07/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
