@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T21:31:04-03:00",
+  "atualizado_em": "2026-12-08T19:23:37-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 33,
+      "coletadas": 34,
       "erro": null,
-      "ultima_ok": "2026-12-07",
+      "ultima_ok": "2026-12-08",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -29,14 +29,14 @@
       "status": "ok",
       "coletadas": 165,
       "erro": null,
-      "ultima_ok": "2026-12-07",
+      "ultima_ok": "2026-12-08",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-07",
+      "ultima_ok": "2026-12-08",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -200,7 +200,7 @@
       "prazo": "2026-12-16",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12611191",
@@ -962,7 +962,7 @@
       "prazo": "2027-01-25",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12956251",
@@ -1236,7 +1236,7 @@
     {
       "id": "gupy:12999379",
       "fonte": "gupy",
-      "titulo": "Estágio de Engenharia de Dados - Business Solutions",
+      "titulo": "Estágio de Engenharia e Dados - Business Solutions",
       "empresa": "Franq",
       "cidade": "Florianópolis",
       "uf": "SC",
