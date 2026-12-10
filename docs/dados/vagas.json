@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T19:23:37-03:00",
+  "atualizado_em": "2026-12-09T22:30:28-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 34,
+      "coletadas": 37,
       "erro": null,
-      "ultima_ok": "2026-12-08",
+      "ultima_ok": "2026-12-09",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 165,
+      "coletadas": 167,
       "erro": null,
-      "ultima_ok": "2026-12-08",
+      "ultima_ok": "2026-12-09",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-08",
+      "ultima_ok": "2026-12-09",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -66,6 +66,46 @@
       "publicada_em": "2026-11-07",
       "prazo": null,
       "vista_em": "2026-12-04",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "backend-br:12507",
+      "fonte": "backend-br",
+      "titulo": "[Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs",
+      "empresa": "hsnlabs",
+      "cidade": "Recife",
+      "uf": null,
+      "modelo": "hibrido",
+      "nivel": "junior",
+      "areas": [
+        "dados",
+        "python"
+      ],
+      "link": "https://github.com/backend-br/vagas/issues/12507",
+      "publicada_em": "2026-12-09",
+      "prazo": null,
+      "vista_em": "2026-12-09",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "backend-br:12508",
+      "fonte": "backend-br",
+      "titulo": "[Remoto] Estágio em Engenharia de IA · Python na hsnlabs",
+      "empresa": "hsnlabs",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "python"
+      ],
+      "link": "https://github.com/backend-br/vagas/issues/12508",
+      "publicada_em": "2026-12-09",
+      "prazo": null,
+      "vista_em": "2026-12-09",
       "encerrada_em": null,
       "ausencias": 0
     },
@@ -199,8 +239,8 @@
       "publicada_em": "2026-10-07",
       "prazo": "2026-12-16",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-09",
+      "ausencias": 3
     },
     {
       "id": "gupy:12611191",
@@ -254,9 +294,9 @@
       ],
       "link": "https://impactabrazil.gupy.io/job/eyJqb2JJZCI6MTI2OTQyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-10-07",
-      "prazo": "2026-12-05",
+      "prazo": "2027-01-04",
       "vista_em": "2026-12-04",
-      "encerrada_em": "2026-12-06",
+      "encerrada_em": null,
       "ausencias": 0
     },
     {
@@ -812,6 +852,25 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:12930760",
+      "fonte": "gupy",
+      "titulo": "PDI SW - Estágio em Desenvolvimento de Software ",
+      "empresa": "Inatel",
+      "cidade": "Santa Rita do Sapucaí",
+      "uf": "MG",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-09",
+      "prazo": "2027-01-21",
+      "vista_em": "2026-12-09",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:12936178",
       "fonte": "gupy",
       "titulo": "Estágio em Projetos & Desenvolvimento de Produtos",
@@ -882,7 +941,7 @@
       ],
       "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NDcwOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-11-26",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -962,7 +1021,7 @@
       "prazo": "2027-01-25",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12956251",
@@ -1056,7 +1115,7 @@
       ],
       "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-01",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -1075,7 +1134,7 @@
       ],
       "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-01",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -1094,7 +1153,7 @@
       ],
       "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5Njg5MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-01",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -1151,7 +1210,7 @@
       ],
       "link": "https://valgroup.gupy.io/job/eyJqb2JJZCI6MTI5NzU5NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-02",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -1249,6 +1308,25 @@
       "publicada_em": "2026-12-07",
       "prazo": "2027-02-04",
       "vista_em": "2026-12-07",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13013216",
+      "fonte": "gupy",
+      "titulo": "Estagio de Desenvolvimento de Sistemas. ",
+      "empresa": "Assessoria Financeira",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://assessoriafinanceira.gupy.io/job/eyJqb2JJZCI6MTMwMTMyMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-09",
+      "prazo": "2027-06-29",
+      "vista_em": "2026-12-09",
       "encerrada_em": null,
       "ausencias": 0
     },

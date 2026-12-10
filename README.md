@@ -24,33 +24,38 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 08/12/2026 às 19:23 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 09/12/2026 às 22:30 · 69 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (0):**
+**Novas hoje (4):**
 
-Nenhuma vaga nova hoje.
+| Vaga | Empresa | Local | Modelo | Nível | Fonte |
+|---|---|---|---|---|---|
+| [\[Remoto\] Estágio em Engenharia de IA · Python na hsnlabs](https://github.com/backend-br/vagas/issues/12508) | hsnlabs | — | remoto | estagio | backend-br |
+| [Estagio de Desenvolvimento de Sistemas.](https://assessoriafinanceira.gupy.io/job/eyJqb2JJZCI6MTMwMTMyMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Assessoria Financeira | São Paulo/SP | presencial | estagio | gupy |
+| [PDI SW - Estágio em Desenvolvimento de Software](https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Inatel | Santa Rita do Sapucaí/MG | presencial | estagio | gupy |
+| [\[Recife - Híbrido\] AI Engineer Jr. · Python & AI Agents na hsnlabs](https://github.com/backend-br/vagas/issues/12507) | hsnlabs | Recife | hibrido | junior | backend-br |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 09/12 | 4 | 1 |
 | 08/12 | 0 | 0 |
 | 07/12 | 4 | 0 |
-| 06/12 | 0 | 1 |
+| 06/12 | 0 | 0 |
 | 05/12 | 0 | 0 |
 | 04/12 | linha de base | — |
 | 03/12 | 0 | 0 |
-| 02/12 | 0 | 0 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 1 | 34 | 08/12 |
+| backend-br | ok | 3 | 37 | 09/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 64 | 165 | 08/12 |
-| qa-brasil | ok | 0 | 2 | 08/12 |
+| gupy | ok | 66 | 167 | 09/12 |
+| qa-brasil | ok | 0 | 2 | 09/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
