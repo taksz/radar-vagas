@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T01:24:31-03:00",
+  "atualizado_em": "2026-12-12T01:11:42-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 37,
+      "coletadas": 36,
       "erro": null,
-      "ultima_ok": "2026-12-11",
+      "ultima_ok": "2026-12-12",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 162,
+      "coletadas": 159,
       "erro": null,
-      "ultima_ok": "2026-12-11",
+      "ultima_ok": "2026-12-12",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-11",
+      "ultima_ok": "2026-12-12",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -982,7 +982,7 @@
       "prazo": "2026-12-12",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12954743",

@@ -24,35 +24,33 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 11/12/2026 às 01:24 · 68 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 12/12/2026 às 01:11 · 68 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (1):**
+**Novas hoje (0):**
 
-| Vaga | Empresa | Local | Modelo | Nível | Fonte |
-|---|---|---|---|---|---|
-| [Estágio em TI \| Hospital São Carlos](https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwMTQ5NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Rede D'Or | Fortaleza/CE | presencial | estagio | gupy |
+Nenhuma vaga nova hoje.
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 12/12 | 0 | 0 |
 | 11/12 | 1 | 2 |
 | 10/12 | 0 | 0 |
 | 09/12 | 4 | 1 |
 | 08/12 | 0 | 0 |
 | 07/12 | 4 | 0 |
 | 06/12 | 0 | 0 |
-| 05/12 | 0 | 0 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 3 | 37 | 11/12 |
+| backend-br | ok | 3 | 36 | 12/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 65 | 162 | 11/12 |
-| qa-brasil | ok | 0 | 2 | 11/12 |
+| gupy | ok | 65 | 159 | 12/12 |
+| qa-brasil | ok | 0 | 2 | 12/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
