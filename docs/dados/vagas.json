@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T23:28:34-03:00",
+  "atualizado_em": "2026-12-15T05:39:22-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 36,
+      "coletadas": 35,
       "erro": null,
-      "ultima_ok": "2026-12-13",
+      "ultima_ok": "2026-12-15",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 156,
+      "coletadas": 151,
       "erro": null,
-      "ultima_ok": "2026-12-13",
+      "ultima_ok": "2026-12-15",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-13",
+      "ultima_ok": "2026-12-15",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -67,7 +67,7 @@
       "prazo": null,
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "backend-br:12507",
@@ -281,6 +281,44 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:12689484",
+      "fonte": "gupy",
+      "titulo": "Estágio TI - Desenvolvimento",
+      "empresa": "Cebrace",
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk0ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-14",
+      "prazo": "2027-01-09",
+      "vista_em": "2026-12-15",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12689557",
+      "fonte": "gupy",
+      "titulo": "Estágio TI - Gestão de Projetos ",
+      "empresa": "Cebrace",
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://cebrace.gupy.io/job/eyJqb2JJZCI6MTI2ODk1NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-14",
+      "prazo": "2027-01-09",
+      "vista_em": "2026-12-15",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:12694290",
       "fonte": "gupy",
       "titulo": "Estágio de desenvolvimento",
@@ -334,8 +372,8 @@
       "publicada_em": "2026-10-19",
       "prazo": "2026-12-13",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 0
+      "encerrada_em": "2026-12-15",
+      "ausencias": 1
     },
     {
       "id": "gupy:12734662",
@@ -353,8 +391,8 @@
       "publicada_em": "2026-10-15",
       "prazo": "2026-12-13",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 0
+      "encerrada_em": "2026-12-15",
+      "ausencias": 1
     },
     {
       "id": "gupy:12758740",
@@ -524,8 +562,8 @@
       "publicada_em": "2026-11-04",
       "prazo": "2026-12-13",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 0
+      "encerrada_em": "2026-12-15",
+      "ausencias": 1
     },
     {
       "id": "gupy:12844780",
@@ -696,7 +734,7 @@
       "prazo": "2027-01-24",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12891329",
@@ -810,7 +848,7 @@
       "publicada_em": "2026-11-18",
       "prazo": "2026-12-14",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-15",
       "ausencias": 0
     },
     {
@@ -1268,7 +1306,7 @@
       ],
       "link": "https://sidi.gupy.io/job/eyJqb2JJZCI6MTI5ODAxMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-03",
-      "prazo": "2027-01-31",
+      "prazo": "2027-01-10",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
