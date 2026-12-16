@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T02:01:55-03:00",
+  "atualizado_em": "2026-12-16T17:16:38-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -27,7 +27,7 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 158,
+      "coletadas": 161,
       "erro": null,
       "ultima_ok": "2026-12-16",
       "falhas_seguidas": 0
@@ -66,8 +66,8 @@
       "publicada_em": "2026-11-07",
       "prazo": null,
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-16",
+      "ausencias": 3
     },
     {
       "id": "backend-br:12507",
@@ -183,7 +183,7 @@
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12512344",
@@ -733,8 +733,8 @@
       "publicada_em": "2026-11-13",
       "prazo": "2027-01-24",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-16",
+      "ausencias": 3
     },
     {
       "id": "gupy:12891329",
@@ -1040,7 +1040,7 @@
       "prazo": "2026-12-18",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12955781",
@@ -1121,7 +1121,7 @@
     {
       "id": "gupy:12966739",
       "fonte": "gupy",
-      "titulo": "Estágio em Suporte de TI - CTIC",
+      "titulo": " CTIC - Estágio em Suporte de TI",
       "empresa": "Inatel",
       "cidade": "Santa Rita do Sapucaí",
       "uf": "MG",
@@ -1517,6 +1517,25 @@
       "link": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-15",
       "prazo": "2027-01-03",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13042150",
+      "fonte": "gupy",
+      "titulo": "Estágio em Dados Mestres - São Paulo",
+      "empresa": "Vigor Alimentos",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDIxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-16",
+      "prazo": "2027-01-15",
       "vista_em": "2026-12-16",
       "encerrada_em": null,
       "ausencias": 0

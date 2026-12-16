@@ -24,25 +24,26 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 16/12/2026 às 02:01 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 16/12/2026 às 17:16 · 64 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (7):**
+**Novas hoje (8):**
 
 | Vaga | Empresa | Local | Modelo | Nível | Fonte |
 |---|---|---|---|---|---|
-| [Estágio em Suporte de TI - CTIC](https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Inatel | Santa Rita do Sapucaí/MG | presencial | estagio | gupy |
-| [Estágio no Setor de Desenvolvimento, Dados e Portfólio de TI](https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Oportunidades Petros | Rio de Janeiro/RJ | hibrido | estagio | gupy |
-| [Estágio no Setor de Desenvolvimento Web](https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Oportunidades Petros | Rio de Janeiro/RJ | hibrido | estagio | gupy |
+| [Estágio em Dados Mestres - São Paulo](https://vigoralimentos.gupy.io/job/eyJqb2JJZCI6MTMwNDIxNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Vigor Alimentos | São Paulo/SP | hibrido | estagio | gupy |
+| [CTIC - Estágio em Suporte de TI](https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Inatel | Santa Rita do Sapucaí/MG | presencial | estagio | gupy |
+| [Analista de Ciência de Dados Júnior](https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Casa dos Ventos | Fortaleza/CE | hibrido | junior | gupy |
+| [Analista de Engenharia de Dados Júnior](https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Casa dos Ventos | Fortaleza/CE | hibrido | junior | gupy |
 | [PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado (Não Remunerado)](https://inatel.gupy.io/job/eyJqb2JJZCI6MTMwMDg0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Inatel | Santa Rita do Sapucaí/MG | presencial | estagio | gupy |
 | [Analista de Dados Júnior](https://deltaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMzU5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Grupo Delta Energia | São Paulo/SP | presencial | junior | gupy |
-| [Analista de Engenharia de Dados Júnior](https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Casa dos Ventos | Fortaleza/CE | hibrido | junior | gupy |
-| [Analista de Ciência de Dados Júnior](https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Casa dos Ventos | Fortaleza/CE | hibrido | junior | gupy |
+| [Estágio no Setor de Desenvolvimento Web](https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Oportunidades Petros | Rio de Janeiro/RJ | hibrido | estagio | gupy |
+| [Estágio no Setor de Desenvolvimento, Dados e Portfólio de TI](https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Oportunidades Petros | Rio de Janeiro/RJ | hibrido | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
-| 16/12 | 7 | 6 |
+| 16/12 | 8 | 8 |
 | 15/12 | 2 | 4 |
 | 14/12 | 0 | 0 |
 | 13/12 | 0 | 1 |
@@ -54,10 +55,10 @@ Atualizado em 16/12/2026 às 02:01 · 65 vagas abertas · [ver todas na página]
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 3 | 35 | 16/12 |
+| backend-br | ok | 2 | 35 | 16/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 62 | 158 | 16/12 |
+| gupy | ok | 62 | 161 | 16/12 |
 | qa-brasil | ok | 0 | 2 | 16/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
