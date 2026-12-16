@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T05:39:22-03:00",
+  "atualizado_em": "2026-12-16T02:01:55-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 35,
       "erro": null,
-      "ultima_ok": "2026-12-15",
+      "ultima_ok": "2026-12-16",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 151,
+      "coletadas": 158,
       "erro": null,
-      "ultima_ok": "2026-12-15",
+      "ultima_ok": "2026-12-16",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-15",
+      "ultima_ok": "2026-12-16",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -67,7 +67,7 @@
       "prazo": null,
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "backend-br:12507",
@@ -183,7 +183,7 @@
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12512344",
@@ -199,7 +199,7 @@
       ],
       "link": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1MTIzNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-09-17",
-      "prazo": "2026-12-20",
+      "prazo": "2027-03-25",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -218,7 +218,7 @@
       ],
       "link": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1NDA0MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-09-21",
-      "prazo": "2026-12-20",
+      "prazo": "2027-03-25",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
       "ausencias": 0
@@ -734,7 +734,7 @@
       "prazo": "2027-01-24",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12891329",
@@ -981,7 +981,7 @@
       "publicada_em": "2026-11-26",
       "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-16",
       "ausencias": 0
     },
     {
@@ -1119,6 +1119,25 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:12966739",
+      "fonte": "gupy",
+      "titulo": "Estágio em Suporte de TI - CTIC",
+      "empresa": "Inatel",
+      "cidade": "Santa Rita do Sapucaí",
+      "uf": "MG",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-01-29",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:12966996",
       "fonte": "gupy",
       "titulo": "Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação)",
@@ -1155,8 +1174,8 @@
       "publicada_em": "2026-12-01",
       "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 0
+      "encerrada_em": "2026-12-16",
+      "ausencias": 1
     },
     {
       "id": "gupy:12968781",
@@ -1174,7 +1193,7 @@
       "publicada_em": "2026-12-01",
       "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-16",
       "ausencias": 0
     },
     {
@@ -1193,7 +1212,7 @@
       "publicada_em": "2026-12-01",
       "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-16",
       "ausencias": 0
     },
     {
@@ -1231,7 +1250,7 @@
       "publicada_em": "2026-12-03",
       "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-16",
       "ausencias": 0
     },
     {
@@ -1250,8 +1269,8 @@
       "publicada_em": "2026-12-02",
       "prazo": "2026-12-15",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 0
+      "encerrada_em": "2026-12-16",
+      "ausencias": 1
     },
     {
       "id": "gupy:12979267",
@@ -1312,6 +1331,44 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:12991598",
+      "fonte": "gupy",
+      "titulo": "Analista de Ciência de Dados Júnior",
+      "empresa": "Casa dos Ventos",
+      "cidade": "Fortaleza",
+      "uf": "CE",
+      "modelo": "hibrido",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-01-14",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:12991768",
+      "fonte": "gupy",
+      "titulo": "Analista de Engenharia de Dados Júnior",
+      "empresa": "Casa dos Ventos",
+      "cidade": "Fortaleza",
+      "uf": "CE",
+      "modelo": "hibrido",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-02-01",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:12996444",
       "fonte": "gupy",
       "titulo": "Estágio em TI - Rio de Janeiro (Híbrido)",
@@ -1350,9 +1407,28 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:13008460",
+      "fonte": "gupy",
+      "titulo": "PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado (Não Remunerado)",
+      "empresa": "Inatel",
+      "cidade": "Santa Rita do Sapucaí",
+      "uf": "MG",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTMwMDg0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-02-06",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:13013216",
       "fonte": "gupy",
-      "titulo": "Estagio de Desenvolvimento de Sistemas. ",
+      "titulo": "Estágio de Desenvolvimento de Sistemas",
       "empresa": "Assessoria Financeira",
       "cidade": "São Paulo",
       "uf": "SP",
@@ -1384,6 +1460,64 @@
       "publicada_em": "2026-12-10",
       "prazo": "2027-11-30",
       "vista_em": "2026-12-11",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13035973",
+      "fonte": "gupy",
+      "titulo": "Analista de Dados Júnior",
+      "empresa": "Grupo Delta Energia",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://deltaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMzU5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-02-12",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13037536",
+      "fonte": "gupy",
+      "titulo": " Estágio no Setor de Desenvolvimento Web",
+      "empresa": "Oportunidades Petros",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc1MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-01-03",
+      "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13037673",
+      "fonte": "gupy",
+      "titulo": " Estágio no Setor de Desenvolvimento, Dados e Portfólio de TI",
+      "empresa": "Oportunidades Petros",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "ti"
+      ],
+      "link": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwMzc2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-15",
+      "prazo": "2027-01-03",
+      "vista_em": "2026-12-16",
       "encerrada_em": null,
       "ausencias": 0
     },
