@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T17:16:38-03:00",
+  "atualizado_em": "2026-12-17T14:13:01-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 35,
       "erro": null,
-      "ultima_ok": "2026-12-16",
+      "ultima_ok": "2026-12-17",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 161,
+      "coletadas": 155,
       "erro": null,
-      "ultima_ok": "2026-12-16",
+      "ultima_ok": "2026-12-17",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-16",
+      "ultima_ok": "2026-12-17",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -182,8 +182,8 @@
       "publicada_em": "2026-08-26",
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-17",
+      "ausencias": 3
     },
     {
       "id": "gupy:12512344",
@@ -259,7 +259,7 @@
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12650296",
@@ -351,10 +351,10 @@
       ],
       "link": "https://tambasa.gupy.io/job/eyJqb2JJZCI6MTI3MjQ3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-10-16",
-      "prazo": "2026-12-12",
+      "prazo": "2027-01-12",
       "vista_em": "2026-12-04",
-      "encerrada_em": "2026-12-13",
-      "ausencias": 1
+      "encerrada_em": null,
+      "ausencias": 0
     },
     {
       "id": "gupy:12734109",
@@ -944,7 +944,7 @@
       "prazo": "2027-01-22",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12938825",
@@ -1040,7 +1040,7 @@
       "prazo": "2026-12-18",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12955781",
@@ -1518,6 +1518,25 @@
       "publicada_em": "2026-12-15",
       "prazo": "2027-01-03",
       "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13041408",
+      "fonte": "gupy",
+      "titulo": "Desenvolvedor Salesforce Junior - Vaga afirmativa para pessoas com deficiencia",
+      "empresa": "Air Company",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDE0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-16",
+      "prazo": "2027-02-13",
+      "vista_em": "2026-12-17",
       "encerrada_em": null,
       "ausencias": 0
     },
