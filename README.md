@@ -24,35 +24,37 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 17/12/2026 às 14:13 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 18/12/2026 às 13:46 · 66 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (1):**
+**Novas hoje (3):**
 
 | Vaga | Empresa | Local | Modelo | Nível | Fonte |
 |---|---|---|---|---|---|
-| [Desenvolvedor Salesforce Junior - Vaga afirmativa para pessoas com deficiencia](https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDE0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Air Company | — | remoto | junior | gupy |
+| [Estágio - Ciência de Dados](https://sistemaindustria.gupy.io/job/eyJqb2JJZCI6MTMwNTI3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional | Brasília/DF | presencial | estagio | gupy |
+| [Estágio Desenvolvimento Analítico - Estabilidade](https://cristalia.gupy.io/job/eyJqb2JJZCI6MTMwNTM2NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Laboratório Cristália | Itapira/SP | presencial | estagio | gupy |
+| [Estágio em Desenvolvimento de Software (4861)](https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTMwNTA3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Keep Simple | São Paulo/SP | presencial | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 18/12 | 3 | 2 |
 | 17/12 | 1 | 1 |
 | 16/12 | 8 | 8 |
 | 15/12 | 2 | 4 |
 | 14/12 | 0 | 0 |
 | 13/12 | 0 | 0 |
 | 12/12 | 0 | 1 |
-| 11/12 | 1 | 2 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 35 | 17/12 |
+| backend-br | ok | 2 | 35 | 18/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 63 | 155 | 17/12 |
-| qa-brasil | ok | 0 | 2 | 17/12 |
+| gupy | ok | 64 | 157 | 18/12 |
+| qa-brasil | ok | 0 | 2 | 18/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
