@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T13:46:24-03:00",
+  "atualizado_em": "2026-12-19T12:54:23-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 35,
       "erro": null,
-      "ultima_ok": "2026-12-18",
+      "ultima_ok": "2026-12-19",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 157,
+      "coletadas": 152,
       "erro": null,
-      "ultima_ok": "2026-12-18",
+      "ultima_ok": "2026-12-19",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-18",
+      "ultima_ok": "2026-12-19",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -258,8 +258,8 @@
       "publicada_em": "2026-10-02",
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-19",
+      "ausencias": 3
     },
     {
       "id": "gupy:12650296",
@@ -354,7 +354,7 @@
       "prazo": "2027-01-12",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12734109",
@@ -487,7 +487,7 @@
       "prazo": "2026-12-26",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12803734",
@@ -811,7 +811,7 @@
       "prazo": "2027-01-14",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12897310",
@@ -943,8 +943,8 @@
       "publicada_em": "2026-11-24",
       "prazo": "2027-01-22",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-19",
+      "ausencias": 3
     },
     {
       "id": "gupy:12938825",
@@ -963,7 +963,7 @@
       "prazo": "2027-01-22",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12947090",
@@ -1116,7 +1116,7 @@
       "prazo": "2027-02-19",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12966739",
@@ -1556,6 +1556,44 @@
       "publicada_em": "2026-12-16",
       "prazo": "2027-01-15",
       "vista_em": "2026-12-16",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13046220",
+      "fonte": "gupy",
+      "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Bárbara do Sul",
+      "empresa": "Programa Cultiva 3tentos",
+      "cidade": "Santa Bárbara do Sul",
+      "uf": "RS",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDYyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-18",
+      "prazo": "2027-02-14",
+      "vista_em": "2026-12-19",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13047660",
+      "fonte": "gupy",
+      "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Maria",
+      "empresa": "Programa Cultiva 3tentos",
+      "cidade": "Santa Maria",
+      "uf": "RS",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDc2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-18",
+      "prazo": "2027-02-14",
+      "vista_em": "2026-12-19",
       "encerrada_em": null,
       "ausencias": 0
     },

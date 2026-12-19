@@ -24,37 +24,36 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 18/12/2026 às 13:46 · 66 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 19/12/2026 às 12:54 · 66 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (3):**
+**Novas hoje (2):**
 
 | Vaga | Empresa | Local | Modelo | Nível | Fonte |
 |---|---|---|---|---|---|
-| [Estágio - Ciência de Dados](https://sistemaindustria.gupy.io/job/eyJqb2JJZCI6MTMwNTI3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional | Brasília/DF | presencial | estagio | gupy |
-| [Estágio Desenvolvimento Analítico - Estabilidade](https://cristalia.gupy.io/job/eyJqb2JJZCI6MTMwNTM2NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Laboratório Cristália | Itapira/SP | presencial | estagio | gupy |
-| [Estágio em Desenvolvimento de Software (4861)](https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTMwNTA3MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Keep Simple | São Paulo/SP | presencial | estagio | gupy |
+| [Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Maria](https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDc2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Programa Cultiva 3tentos | Santa Maria/RS | presencial | estagio | gupy |
+| [Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Bárbara do Sul](https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDYyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Programa Cultiva 3tentos | Santa Bárbara do Sul/RS | presencial | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 19/12 | 2 | 2 |
 | 18/12 | 3 | 2 |
 | 17/12 | 1 | 1 |
 | 16/12 | 8 | 8 |
 | 15/12 | 2 | 4 |
 | 14/12 | 0 | 0 |
 | 13/12 | 0 | 0 |
-| 12/12 | 0 | 1 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 35 | 18/12 |
+| backend-br | ok | 2 | 35 | 19/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 64 | 157 | 18/12 |
-| qa-brasil | ok | 0 | 2 | 18/12 |
+| gupy | ok | 64 | 152 | 19/12 |
+| qa-brasil | ok | 0 | 2 | 19/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
