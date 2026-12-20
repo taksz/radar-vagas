@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T12:54:23-03:00",
+  "atualizado_em": "2026-12-20T13:08:24-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 35,
       "erro": null,
-      "ultima_ok": "2026-12-19",
+      "ultima_ok": "2026-12-20",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 152,
+      "coletadas": 151,
       "erro": null,
-      "ultima_ok": "2026-12-19",
+      "ultima_ok": "2026-12-20",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-19",
+      "ultima_ok": "2026-12-20",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -353,8 +353,8 @@
       "publicada_em": "2026-10-16",
       "prazo": "2027-01-12",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-20",
+      "ausencias": 3
     },
     {
       "id": "gupy:12734109",
@@ -487,7 +487,7 @@
       "prazo": "2026-12-26",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12803734",
@@ -810,8 +810,8 @@
       "publicada_em": "2026-11-16",
       "prazo": "2027-01-14",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-20",
+      "ausencias": 3
     },
     {
       "id": "gupy:12897310",
@@ -963,7 +963,7 @@
       "prazo": "2027-01-22",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12947090",
@@ -1115,8 +1115,8 @@
       "publicada_em": "2026-12-01",
       "prazo": "2027-02-19",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-20",
+      "ausencias": 3
     },
     {
       "id": "gupy:12966739",

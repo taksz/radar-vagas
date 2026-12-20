@@ -24,36 +24,33 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 19/12/2026 às 12:54 · 66 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 20/12/2026 às 13:08 · 63 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (2):**
+**Novas hoje (0):**
 
-| Vaga | Empresa | Local | Modelo | Nível | Fonte |
-|---|---|---|---|---|---|
-| [Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Maria](https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDc2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Programa Cultiva 3tentos | Santa Maria/RS | presencial | estagio | gupy |
-| [Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Bárbara do Sul](https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDYyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Programa Cultiva 3tentos | Santa Bárbara do Sul/RS | presencial | estagio | gupy |
+Nenhuma vaga nova hoje.
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 20/12 | 0 | 3 |
 | 19/12 | 2 | 2 |
 | 18/12 | 3 | 2 |
 | 17/12 | 1 | 1 |
 | 16/12 | 8 | 8 |
 | 15/12 | 2 | 4 |
 | 14/12 | 0 | 0 |
-| 13/12 | 0 | 0 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 35 | 19/12 |
+| backend-br | ok | 2 | 35 | 20/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 64 | 152 | 19/12 |
-| qa-brasil | ok | 0 | 2 | 19/12 |
+| gupy | ok | 61 | 151 | 20/12 |
+| qa-brasil | ok | 0 | 2 | 20/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
