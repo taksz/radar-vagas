@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T13:08:24-03:00",
+  "atualizado_em": "2026-12-21T17:14:09-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 35,
       "erro": null,
-      "ultima_ok": "2026-12-20",
+      "ultima_ok": "2026-12-21",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 151,
+      "coletadas": 152,
       "erro": null,
-      "ultima_ok": "2026-12-20",
+      "ultima_ok": "2026-12-21",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-20",
+      "ultima_ok": "2026-12-21",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -486,8 +486,8 @@
       "publicada_em": "2026-10-28",
       "prazo": "2026-12-26",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-21",
+      "ausencias": 3
     },
     {
       "id": "gupy:12803734",
@@ -962,8 +962,8 @@
       "publicada_em": "2026-11-27",
       "prazo": "2027-01-22",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-21",
+      "ausencias": 3
     },
     {
       "id": "gupy:12947090",
@@ -1560,6 +1560,25 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:13045958",
+      "fonte": "gupy",
+      "titulo": "Estágio de Treinamento e Desenvolvimento",
+      "empresa": "Baterias Moura",
+      "cidade": "Recife",
+      "uf": "PE",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-21",
+      "prazo": "2027-02-14",
+      "vista_em": "2026-12-21",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:13046220",
       "fonte": "gupy",
       "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Santa Bárbara do Sul",
@@ -1651,6 +1670,25 @@
       "publicada_em": "2026-12-18",
       "prazo": "2027-01-03",
       "vista_em": "2026-12-18",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13054574",
+      "fonte": "gupy",
+      "titulo": "Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)",
+      "empresa": "Montreal | Tecnologia e Inovação",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "trainee",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-21",
+      "prazo": "2027-01-14",
+      "vista_em": "2026-12-21",
       "encerrada_em": null,
       "ausencias": 0
     },

@@ -24,33 +24,36 @@ Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, A
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 20/12/2026 às 13:08 · 63 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 21/12/2026 às 17:14 · 63 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (0):**
+**Novas hoje (2):**
 
-Nenhuma vaga nova hoje.
+| Vaga | Empresa | Local | Modelo | Nível | Fonte |
+|---|---|---|---|---|---|
+| [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Montreal \| Tecnologia e Inovação | — | remoto | trainee | gupy |
+| [Estágio de Treinamento e Desenvolvimento](https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Baterias Moura | Recife/PE | hibrido | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 21/12 | 2 | 2 |
 | 20/12 | 0 | 3 |
 | 19/12 | 2 | 2 |
 | 18/12 | 3 | 2 |
 | 17/12 | 1 | 1 |
 | 16/12 | 8 | 8 |
 | 15/12 | 2 | 4 |
-| 14/12 | 0 | 0 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 35 | 20/12 |
+| backend-br | ok | 2 | 35 | 21/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 61 | 151 | 20/12 |
-| qa-brasil | ok | 0 | 2 | 20/12 |
+| gupy | ok | 61 | 152 | 21/12 |
+| qa-brasil | ok | 0 | 2 | 21/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
