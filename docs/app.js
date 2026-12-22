@@ -473,7 +473,7 @@ if (typeof document !== "undefined") {
         limparAviso();
         if (!vagas.length) {
           contagem.textContent = "Ainda não há vagas coletadas.";
-          aviso.textContent = "A primeira coleta roda todo dia às 8h.";
+          aviso.textContent = "As coletas rodam três vezes por semana, às 8h.";
           aviso.hidden = false;
           return;
         }

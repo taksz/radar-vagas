@@ -8,10 +8,10 @@
   <img src="https://img.shields.io/badge/GitHub_Pages-p%C3%A1gina-222222?style=flat&logo=github&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/tests-pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" />
   <img src="https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=flat" alt="Licença MIT" />
-  <a href="https://github.com/taksz/radar-vagas/actions/workflows/coleta.yml"><img src="https://github.com/taksz/radar-vagas/actions/workflows/coleta.yml/badge.svg" alt="Status da coleta diária" /></a>
+  <a href="https://github.com/taksz/radar-vagas/actions/workflows/coleta.yml"><img src="https://github.com/taksz/radar-vagas/actions/workflows/coleta.yml/badge.svg" alt="Status da coleta" /></a>
 </p>
 
-Robô em Python que **procura todo dia vagas de estágio e júnior** em Dados, Automação, Python e TI, com foco em vagas **remotas e no Distrito Federal**. Ele roda sozinho no GitHub Actions, guarda o histórico em um JSON, atualiza o bloco abaixo e publica uma página com busca e filtros. Cada execução gera um commit com o dado do dia.
+Robô em Python que **procura vagas de estágio e júnior três vezes por semana** em Dados, Automação, Python e TI, com foco em vagas **remotas e no Distrito Federal**. Ele roda sozinho no GitHub Actions, guarda o histórico em um JSON, atualiza o bloco abaixo e publica uma página com busca e filtros. Cada execução gera um commit com o dado do dia.
 
 **Demonstração ao vivo:** [taksz.github.io/radar-vagas](https://taksz.github.io/radar-vagas/)
 
@@ -70,11 +70,11 @@ config.yml ─► para cada fonte ativa (isolada: se uma falha, as outras seguem
            ─► o workflow faz o commit e publica a pasta docs/ no GitHub Pages
 ```
 
-- **Agendamento:** o workflow `coleta.yml` roda todo dia às 8h17 de Brasília e também pode ser disparado à mão (`workflow_dispatch`). Antes de coletar, ele roda os testes.
-- **Commit diário:** o dado do dia (JSON e README) é o próprio conteúdo do commit, feito com o autor do projeto. A mensagem sai do resumo, por exemplo `vagas 04/12: 3 novas, 1 encerrada (27 abertas)`, ou `vagas 04/12: sem novidades (27 abertas)` quando nada mudou. Não há commit vazio nem arquivo "carimbo".
+- **Agendamento:** o workflow `coleta.yml` dispara às segundas, terças, quartas e sextas, às 8h17 de Brasília, e o job `agenda` (`src/agenda.py`) escolhe 3 por semana, alternando: numa semana segunda, quarta e sexta; na seguinte, segunda, terça e quarta. Também pode ser disparado à mão (`workflow_dispatch`). Antes de coletar, ele roda os testes.
+- **Commit por coleta:** o dado da coleta (JSON e README) é o próprio conteúdo do commit, feito com o autor do projeto. A mensagem sai do resumo, por exemplo `vagas 04/12: 3 novas, 1 encerrada (27 abertas)`, ou `vagas 04/12: sem novidades (27 abertas)` quando nada mudou. Não há commit vazio nem arquivo "carimbo".
 - **Nível e área:** o nível (estágio, trainee, júnior) e a área vêm do título e das labels, por palavra inteira. Vagas sênior ou pleno, bancos de talentos e áreas fora do foco são descartados.
 - **Vaga encerrada:** uma vaga é marcada como encerrada quando some da busca por 3 coletas seguidas em que a fonte respondeu, ou quando o prazo de inscrição vence. Se a fonte falha, as vagas dela não são marcadas como ausentes.
-- **Falhas:** uma fonte que falha aparece como "falhou" na tabela de fontes e o resto segue. O job só fica vermelho se todas falharem ou se uma falhar 3 dias seguidos. Os dados são gravados mesmo assim.
+- **Falhas:** uma fonte que falha aparece como "falhou" na tabela de fontes e o resto segue. O job só fica vermelho se todas falharem ou se uma falhar 3 coletas seguidas. Os dados são gravados mesmo assim.
 - **Página:** HTML, CSS e JS puros, sem etapa de build, lendo `dados/vagas.json`. Os filtros ficam na URL e os textos entram na tela só como texto, nunca como HTML.
 
 ## Fontes e respeito aos sites
@@ -88,15 +88,16 @@ config.yml ─► para cada fonte ativa (isolada: se uma falha, as outras seguem
 - Nada de login, de LinkedIn ou de Indeed: o projeto só lê dados públicos.
 - O `User-Agent` identifica o projeto (`radar-vagas/1.0 (+https://github.com/taksz/radar-vagas)`), sem e-mail.
 - Há uma pausa de 1,5 s entre requisições (o mesmo cliente atende todas as fontes, então a pausa vale entre quaisquer duas requisições), timeout de 20 s e uma única nova tentativa, só em timeout, falha de conexão ou erro 5xx. Em HTTP 429 (ou 403 da API do GitHub) a fonte falha, sem insistir.
-- O volume é pequeno: algumas dezenas de requisições por dia.
+- O volume é pequeno: algumas dezenas de requisições por coleta.
 - Se o endpoint da Gupy mudar, o robô avisa em vez de gravar lixo: um campo obrigatório ausente ou uma busca que volta toda vazia marca a fonte como "falhou".
 
 ## Estrutura
 
 ```text
 radar-vagas/
-├── .github/workflows/coleta.yml   # testes, coleta diária, commit e publicação
+├── .github/workflows/coleta.yml   # testes, coleta, commit e publicação
 ├── src/
+│   ├── agenda.py         # decide se hoje é dia de coleta (alterna as semanas)
 │   ├── cli.py            # linha de comando: coletar, readme, mensagem
 │   ├── coleta.py         # orquestra uma execução e define o código de saída
 │   ├── config.py         # lê e valida o config.yml

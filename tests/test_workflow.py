@@ -25,7 +25,7 @@ def _passos_texto(job):
 
 def test_cron_e_dispatch():
     gatilhos = _gatilhos(_carregar())
-    assert gatilhos["schedule"] == [{"cron": "17 11 * * *"}]
+    assert gatilhos["schedule"] == [{"cron": "17 11 * * 1,2,3,5"}]
     assert "workflow_dispatch" in gatilhos
 
 
@@ -64,3 +64,18 @@ def test_coleta_depende_dos_testes():
         if str(p.get("uses", "")).startswith("actions/checkout")
     ]
     assert checkout and checkout[0]["with"]["ref"] == "main"
+
+
+def test_agenda_decide_se_testes_e_coleta_rodam():
+    jobs = _carregar()["jobs"]
+    assert "python3 src/agenda.py" in _passos_texto(jobs["agenda"])
+    assert jobs["agenda"]["outputs"]["rodar"]
+    assert jobs["testes"]["needs"] == "agenda"
+    assert "needs.agenda.outputs.rodar == 'true'" in jobs["testes"]["if"]
+    assert "agenda" in jobs["coletar"]["needs"] and "testes" in jobs["coletar"]["needs"]
+    assert "needs.agenda.outputs.rodar == 'true'" in jobs["coletar"]["if"]
+
+
+def test_publicar_nao_roda_quando_a_agenda_pula_o_dia():
+    # publicar exige testes com sucesso; num dia pulado os testes ficam "skipped".
+    assert "needs.testes.result == 'success'" in _carregar()["jobs"]["publicar"]["if"]

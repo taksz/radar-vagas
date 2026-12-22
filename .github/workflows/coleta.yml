@@ -1,19 +1,35 @@
-name: Coleta diária de vagas
+name: Coleta de vagas
 
 on:
   push:
     branches: [main]
   pull_request:
   schedule:
-    - cron: "17 11 * * *" # 8h17 de Brasília (UTC-3); minuto "quebrado" sofre menos atraso que :00
+    - cron: "17 11 * * 1,2,3,5" # seg, ter, qua e sex, 8h17 de Brasília (UTC-3); o job agenda escolhe 3 por semana, alternando
+      # minuto "quebrado" sofre menos atraso que :00
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
+  agenda:
+    name: Conferir a agenda
+    runs-on: ubuntu-latest
+    outputs:
+      rodar: ${{ steps.agenda.outputs.rodar }}
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Ver se hoje é dia de coleta
+        id: agenda
+        run: python3 src/agenda.py
+
   testes:
     name: Testes
+    needs: agenda
+    if: needs.agenda.outputs.rodar == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Baixar o código
@@ -35,8 +51,8 @@ jobs:
 
   coletar:
     name: Coletar vagas
-    needs: testes
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: [agenda, testes]
+    if: needs.agenda.outputs.rodar == 'true' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     permissions:
       contents: write
