@@ -24,36 +24,39 @@ Robô em Python que **procura vagas de estágio e júnior três vezes por semana
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 21/12/2026 às 17:14 · 63 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 23/12/2026 às 14:54 · 68 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (2):**
+**Novas hoje (5):**
 
 | Vaga | Empresa | Local | Modelo | Nível | Fonte |
 |---|---|---|---|---|---|
-| [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNTQ1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Montreal \| Tecnologia e Inovação | — | remoto | trainee | gupy |
-| [Estágio de Treinamento e Desenvolvimento](https://redemoura.gupy.io/job/eyJqb2JJZCI6MTMwNDU5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Baterias Moura | Recife/PE | hibrido | estagio | gupy |
+| [Analista de Suporte Field Service Junior](https://grupo-tlc.gupy.io/job/eyJqb2JJZCI6MTMwNzI4NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | https://www.linkedin.com/company/tellescom/ | — | remoto | junior | gupy |
+| [Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - MT](https://3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNjU3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 3tentos | Vera/MT | presencial | estagio | gupy |
+| [Estágio em Setor de Desenvolvimento, Dados e Portfólio de TI](https://petros.gupy.io/job/eyJqb2JJZCI6MTMwNzE0OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Oportunidades Petros | Rio de Janeiro/RJ | hibrido | estagio | gupy |
+| [AZZAS F&L \| Estágio em Ciência de Dados \| Labs](https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI4Mzc5NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | AZZAS 2154 FASHION & LIFESTYLE | Rio de Janeiro/RJ | hibrido | estagio | gupy |
+| [Estágio em TI](https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjY2MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | CNA Idiomas | Rio de Janeiro/RJ | presencial | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 23/12 | 5 | 0 |
+| 22/12 | 0 | 0 |
 | 21/12 | 2 | 2 |
 | 20/12 | 0 | 3 |
 | 19/12 | 2 | 2 |
 | 18/12 | 3 | 2 |
 | 17/12 | 1 | 1 |
-| 16/12 | 8 | 8 |
-| 15/12 | 2 | 4 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 35 | 21/12 |
+| backend-br | ok | 2 | 34 | 23/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 61 | 152 | 21/12 |
-| qa-brasil | ok | 0 | 2 | 21/12 |
+| gupy | ok | 66 | 156 | 23/12 |
+| qa-brasil | ok | 0 | 2 | 23/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->

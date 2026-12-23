@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T17:14:09-03:00",
+  "atualizado_em": "2026-12-23T14:54:17-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 35,
+      "coletadas": 34,
       "erro": null,
-      "ultima_ok": "2026-12-21",
+      "ultima_ok": "2026-12-23",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 152,
+      "coletadas": 156,
       "erro": null,
-      "ultima_ok": "2026-12-21",
+      "ultima_ok": "2026-12-23",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-21",
+      "ultima_ok": "2026-12-23",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -468,7 +468,7 @@
       "prazo": "2026-12-25",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12797524",
@@ -564,6 +564,25 @@
       "vista_em": "2026-12-04",
       "encerrada_em": "2026-12-15",
       "ausencias": 1
+    },
+    {
+      "id": "gupy:12837974",
+      "fonte": "gupy",
+      "titulo": "AZZAS F&L | Estágio em Ciência de Dados | Labs ",
+      "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI4Mzc5NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-22",
+      "prazo": "2027-02-27",
+      "vista_em": "2026-12-23",
+      "encerrada_em": null,
+      "ausencias": 0
     },
     {
       "id": "gupy:12844780",
@@ -696,7 +715,7 @@
       "prazo": "2027-01-10",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12881617",
@@ -1592,7 +1611,7 @@
       ],
       "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDYyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-18",
-      "prazo": "2027-02-14",
+      "prazo": "2027-01-14",
       "vista_em": "2026-12-19",
       "encerrada_em": null,
       "ausencias": 0
@@ -1611,7 +1630,7 @@
       ],
       "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNDc2NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-12-18",
-      "prazo": "2027-02-14",
+      "prazo": "2027-01-14",
       "vista_em": "2026-12-19",
       "encerrada_em": null,
       "ausencias": 0
@@ -1633,7 +1652,7 @@
       "prazo": "2027-02-14",
       "vista_em": "2026-12-18",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:13052788",
@@ -1689,6 +1708,83 @@
       "publicada_em": "2026-12-21",
       "prazo": "2027-01-14",
       "vista_em": "2026-12-21",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13065773",
+      "fonte": "gupy",
+      "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - MT",
+      "empresa": "3tentos",
+      "cidade": "Vera",
+      "uf": "MT",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNjU3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-23",
+      "prazo": "2027-02-19",
+      "vista_em": "2026-12-23",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13066634",
+      "fonte": "gupy",
+      "titulo": "Estágio em TI ",
+      "empresa": "CNA Idiomas",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://cnaidiomas.gupy.io/job/eyJqb2JJZCI6MTMwNjY2MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-22",
+      "prazo": "2027-02-19",
+      "vista_em": "2026-12-23",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13071494",
+      "fonte": "gupy",
+      "titulo": "Estágio em Setor de Desenvolvimento, Dados e Portfólio de TI",
+      "empresa": "Oportunidades Petros",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "modelo": "hibrido",
+      "nivel": "estagio",
+      "areas": [
+        "dados",
+        "ti"
+      ],
+      "link": "https://petros.gupy.io/job/eyJqb2JJZCI6MTMwNzE0OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-23",
+      "prazo": "2027-01-10",
+      "vista_em": "2026-12-23",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13072850",
+      "fonte": "gupy",
+      "titulo": "Analista de Suporte Field Service Junior",
+      "empresa": "https://www.linkedin.com/company/tellescom/",
+      "cidade": null,
+      "uf": null,
+      "modelo": "remoto",
+      "nivel": "junior",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://grupo-tlc.gupy.io/job/eyJqb2JJZCI6MTMwNzI4NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-23",
+      "prazo": "2027-04-29",
+      "vista_em": "2026-12-23",
       "encerrada_em": null,
       "ausencias": 0
     },
