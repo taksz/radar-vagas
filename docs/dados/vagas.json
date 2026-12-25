@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T14:54:17-03:00",
+  "atualizado_em": "2026-12-25T14:43:28-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 34,
+      "coletadas": 33,
       "erro": null,
-      "ultima_ok": "2026-12-23",
+      "ultima_ok": "2026-12-25",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -29,14 +29,14 @@
       "status": "ok",
       "coletadas": 156,
       "erro": null,
-      "ultima_ok": "2026-12-23",
+      "ultima_ok": "2026-12-25",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 2,
       "erro": null,
-      "ultima_ok": "2026-12-23",
+      "ultima_ok": "2026-12-25",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -448,7 +448,7 @@
       "publicada_em": "2026-10-26",
       "prazo": "2026-12-24",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-25",
       "ausencias": 0
     },
     {
@@ -468,7 +468,7 @@
       "prazo": "2026-12-25",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12797524",
@@ -560,10 +560,10 @@
       ],
       "link": "https://daniel-ip.gupy.io/job/eyJqb2JJZCI6MTI4MzY5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-11-04",
-      "prazo": "2026-12-13",
+      "prazo": "2027-01-03",
       "vista_em": "2026-12-04",
-      "encerrada_em": "2026-12-15",
-      "ausencias": 1
+      "encerrada_em": null,
+      "ausencias": 0
     },
     {
       "id": "gupy:12837974",
@@ -658,7 +658,7 @@
       "prazo": "2027-01-07",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12859750",
@@ -715,7 +715,7 @@
       "prazo": "2027-01-10",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12881617",
@@ -1557,7 +1557,7 @@
       "prazo": "2027-02-13",
       "vista_em": "2026-12-17",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:13042150",
@@ -1652,7 +1652,7 @@
       "prazo": "2027-02-14",
       "vista_em": "2026-12-18",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:13052788",
