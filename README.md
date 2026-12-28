@@ -24,33 +24,36 @@ Robô em Python que **procura vagas de estágio e júnior três vezes por semana
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 25/12/2026 às 14:43 · 68 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 28/12/2026 às 18:29 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
-**Novas hoje (0):**
+**Novas hoje (2):**
 
-Nenhuma vaga nova hoje.
+| Vaga | Empresa | Local | Modelo | Nível | Fonte |
+|---|---|---|---|---|---|
+| [Estágio de Desenvolvimento de Produto \| Cosméticos](https://touticosmetics.gupy.io/job/eyJqb2JJZCI6MTMwNzY1NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Kiosk Brands | Recife/PE | presencial | estagio | gupy |
+| [Engenheiro de Dados Junior (Ribeirão Preto) - Grupo EBEG](https://ebeg.gupy.io/job/eyJqb2JJZCI6MTMwNjgwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Grupo EBEG | Ribeirão Preto/SP | presencial | junior | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 28/12 | 2 | 5 |
+| 27/12 | 0 | 0 |
+| 26/12 | 0 | 0 |
 | 25/12 | 0 | 1 |
 | 24/12 | 0 | 0 |
 | 23/12 | 5 | 0 |
 | 22/12 | 0 | 0 |
-| 21/12 | 2 | 2 |
-| 20/12 | 0 | 3 |
-| 19/12 | 2 | 2 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 33 | 25/12 |
+| backend-br | ok | 2 | 33 | 28/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 66 | 156 | 25/12 |
-| qa-brasil | ok | 0 | 2 | 25/12 |
+| gupy | ok | 63 | 151 | 28/12 |
+| qa-brasil | ok | 0 | 1 | 28/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->

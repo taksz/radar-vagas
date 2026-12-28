@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T14:43:28-03:00",
+  "atualizado_em": "2026-12-28T18:29:41-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 33,
       "erro": null,
-      "ultima_ok": "2026-12-25",
+      "ultima_ok": "2026-12-28",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 156,
+      "coletadas": 151,
       "erro": null,
-      "ultima_ok": "2026-12-25",
+      "ultima_ok": "2026-12-28",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
-      "coletadas": 2,
+      "coletadas": 1,
       "erro": null,
-      "ultima_ok": "2026-12-25",
+      "ultima_ok": "2026-12-28",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -275,7 +275,7 @@
       ],
       "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI2NTAyOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-10-29",
-      "prazo": "2026-12-30",
+      "prazo": "2027-01-30",
       "vista_em": "2026-12-07",
       "encerrada_em": null,
       "ausencias": 0
@@ -467,8 +467,8 @@
       "publicada_em": "2026-11-03",
       "prazo": "2026-12-25",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-28",
+      "ausencias": 3
     },
     {
       "id": "gupy:12797524",
@@ -505,7 +505,7 @@
       "publicada_em": "2026-10-29",
       "prazo": "2026-12-27",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-28",
       "ausencias": 0
     },
     {
@@ -582,7 +582,7 @@
       "prazo": "2027-02-27",
       "vista_em": "2026-12-23",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12844780",
@@ -639,7 +639,7 @@
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12855294",
@@ -658,7 +658,7 @@
       "prazo": "2027-01-07",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12859750",
@@ -714,8 +714,8 @@
       "publicada_em": "2026-11-13",
       "prazo": "2027-01-10",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-28",
+      "ausencias": 3
     },
     {
       "id": "gupy:12881617",
@@ -886,7 +886,7 @@
       "publicada_em": "2026-11-18",
       "prazo": "2026-12-27",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
+      "encerrada_em": "2026-12-28",
       "ausencias": 0
     },
     {
@@ -1557,7 +1557,7 @@
       "prazo": "2027-02-13",
       "vista_em": "2026-12-17",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:13042150",
@@ -1651,8 +1651,8 @@
       "publicada_em": "2026-12-18",
       "prazo": "2027-02-14",
       "vista_em": "2026-12-18",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-28",
+      "ausencias": 3
     },
     {
       "id": "gupy:13052788",
@@ -1750,6 +1750,25 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:13068024",
+      "fonte": "gupy",
+      "titulo": "Engenheiro de Dados Junior (Ribeirão Preto) - Grupo EBEG",
+      "empresa": "Grupo EBEG",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "junior",
+      "areas": [
+        "dados"
+      ],
+      "link": "https://ebeg.gupy.io/job/eyJqb2JJZCI6MTMwNjgwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-28",
+      "prazo": "2027-04-29",
+      "vista_em": "2026-12-28",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:13071494",
       "fonte": "gupy",
       "titulo": "Estágio em Setor de Desenvolvimento, Dados e Portfólio de TI",
@@ -1785,6 +1804,25 @@
       "publicada_em": "2026-12-23",
       "prazo": "2027-04-29",
       "vista_em": "2026-12-23",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13076551",
+      "fonte": "gupy",
+      "titulo": "Estágio de Desenvolvimento de Produto | Cosméticos ",
+      "empresa": "Kiosk Brands",
+      "cidade": "Recife",
+      "uf": "PE",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://touticosmetics.gupy.io/job/eyJqb2JJZCI6MTMwNzY1NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-28",
+      "prazo": "2027-03-27",
+      "vista_em": "2026-12-28",
       "encerrada_em": null,
       "ausencias": 0
     },
