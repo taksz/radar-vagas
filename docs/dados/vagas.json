@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T18:29:41-03:00",
+  "atualizado_em": "2026-12-29T15:49:56-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
     "backend-br": {
       "status": "ok",
-      "coletadas": 33,
+      "coletadas": 32,
       "erro": null,
-      "ultima_ok": "2026-12-28",
+      "ultima_ok": "2026-12-29",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -29,14 +29,14 @@
       "status": "ok",
       "coletadas": 151,
       "erro": null,
-      "ultima_ok": "2026-12-28",
+      "ultima_ok": "2026-12-29",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 1,
       "erro": null,
-      "ultima_ok": "2026-12-28",
+      "ultima_ok": "2026-12-29",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -582,7 +582,7 @@
       "prazo": "2027-02-27",
       "vista_em": "2026-12-23",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12844780",
@@ -639,7 +639,7 @@
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12855294",
@@ -657,8 +657,8 @@
       "publicada_em": "2026-11-23",
       "prazo": "2027-01-07",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-29",
+      "ausencias": 3
     },
     {
       "id": "gupy:12859750",
@@ -1404,7 +1404,7 @@
       "prazo": "2027-02-04",
       "vista_em": "2026-12-07",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12999379",
@@ -1556,8 +1556,8 @@
       "publicada_em": "2026-12-16",
       "prazo": "2027-02-13",
       "vista_em": "2026-12-17",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-29",
+      "ausencias": 3
     },
     {
       "id": "gupy:13042150",
@@ -1769,6 +1769,25 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:13068233",
+      "fonte": "gupy",
+      "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Querência/MT",
+      "empresa": "Programa Cultiva 3tentos",
+      "cidade": "Querência",
+      "uf": "MT",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNjgyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-29",
+      "prazo": "2027-02-19",
+      "vista_em": "2026-12-29",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:13071494",
       "fonte": "gupy",
       "titulo": "Estágio em Setor de Desenvolvimento, Dados e Portfólio de TI",
@@ -1823,6 +1842,25 @@
       "publicada_em": "2026-12-28",
       "prazo": "2027-03-27",
       "vista_em": "2026-12-28",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13081480",
+      "fonte": "gupy",
+      "titulo": "Estágio Superior Não Obrigatório (Desenvolvimento Humano)",
+      "empresa": "Estágio Aurora",
+      "cidade": "Guatambú",
+      "uf": "SC",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagiosauroracoop.gupy.io/job/eyJqb2JJZCI6MTMwODE0ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-29",
+      "prazo": "2027-01-04",
+      "vista_em": "2026-12-29",
       "encerrada_em": null,
       "ausencias": 0
     },

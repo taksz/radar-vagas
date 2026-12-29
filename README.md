@@ -24,36 +24,36 @@ Robô em Python que **procura vagas de estágio e júnior três vezes por semana
 
 <!-- VAGAS:INICIO -->
 
-Atualizado em 28/12/2026 às 18:29 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
+Atualizado em 29/12/2026 às 15:49 · 65 vagas abertas · [ver todas na página](https://taksz.github.io/radar-vagas/)
 
 **Novas hoje (2):**
 
 | Vaga | Empresa | Local | Modelo | Nível | Fonte |
 |---|---|---|---|---|---|
-| [Estágio de Desenvolvimento de Produto \| Cosméticos](https://touticosmetics.gupy.io/job/eyJqb2JJZCI6MTMwNzY1NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Kiosk Brands | Recife/PE | presencial | estagio | gupy |
-| [Engenheiro de Dados Junior (Ribeirão Preto) - Grupo EBEG](https://ebeg.gupy.io/job/eyJqb2JJZCI6MTMwNjgwMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Grupo EBEG | Ribeirão Preto/SP | presencial | junior | gupy |
+| [Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Querência/MT](https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNjgyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Programa Cultiva 3tentos | Querência/MT | presencial | estagio | gupy |
+| [Estágio Superior Não Obrigatório (Desenvolvimento Humano)](https://estagiosauroracoop.gupy.io/job/eyJqb2JJZCI6MTMwODE0ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | Estágio Aurora | Guatambú/SC | presencial | estagio | gupy |
 
 **Últimos 7 dias:**
 
 | Dia | Novas | Encerradas |
 |---|---|---|
+| 29/12 | 2 | 2 |
 | 28/12 | 2 | 5 |
 | 27/12 | 0 | 0 |
 | 26/12 | 0 | 0 |
 | 25/12 | 0 | 1 |
 | 24/12 | 0 | 0 |
 | 23/12 | 5 | 0 |
-| 22/12 | 0 | 0 |
 
 **Fontes:**
 
 | Fonte | Status | Abertas | Coletadas hoje | Última coleta OK |
 |---|---|---|---|---|
-| backend-br | ok | 2 | 33 | 28/12 |
+| backend-br | ok | 2 | 32 | 29/12 |
 | dotnetdevbr | desativada | 0 | 0 | — |
 | frontendbr | desativada | 0 | 0 | — |
-| gupy | ok | 63 | 151 | 28/12 |
-| qa-brasil | ok | 0 | 1 | 28/12 |
+| gupy | ok | 63 | 151 | 29/12 |
+| qa-brasil | ok | 0 | 1 | 29/12 |
 | react-brasil | desativada | 0 | 0 | — |
 
 <!-- VAGAS:FIM -->
