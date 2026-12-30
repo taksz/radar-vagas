@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T15:49:56-03:00",
+  "atualizado_em": "2026-12-30T15:27:01-03:00",
   "desde": "2026-12-04",
   "pagina": "https://taksz.github.io/radar-vagas/",
   "fontes": {
@@ -8,7 +8,7 @@
       "status": "ok",
       "coletadas": 32,
       "erro": null,
-      "ultima_ok": "2026-12-29",
+      "ultima_ok": "2026-12-30",
       "falhas_seguidas": 0
     },
     "dotnetdevbr": {
@@ -27,16 +27,16 @@
     },
     "gupy": {
       "status": "ok",
-      "coletadas": 151,
+      "coletadas": 150,
       "erro": null,
-      "ultima_ok": "2026-12-29",
+      "ultima_ok": "2026-12-30",
       "falhas_seguidas": 0
     },
     "qa-brasil": {
       "status": "ok",
       "coletadas": 1,
       "erro": null,
-      "ultima_ok": "2026-12-29",
+      "ultima_ok": "2026-12-30",
       "falhas_seguidas": 0
     },
     "react-brasil": {
@@ -525,7 +525,7 @@
       "prazo": "2026-12-30",
       "vista_em": "2026-12-07",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12834085",
@@ -581,8 +581,8 @@
       "publicada_em": "2026-12-22",
       "prazo": "2027-02-27",
       "vista_em": "2026-12-23",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-30",
+      "ausencias": 3
     },
     {
       "id": "gupy:12844780",
@@ -638,8 +638,8 @@
       "publicada_em": "2026-11-06",
       "prazo": "2026-12-30",
       "vista_em": "2026-12-04",
-      "encerrada_em": null,
-      "ausencias": 2
+      "encerrada_em": "2026-12-30",
+      "ausencias": 3
     },
     {
       "id": "gupy:12855294",
@@ -770,9 +770,9 @@
       ],
       "link": "https://petros.gupy.io/job/eyJqb2JJZCI6MTI4OTEzMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "publicada_em": "2026-11-13",
-      "prazo": "2026-12-03",
+      "prazo": "2027-01-10",
       "vista_em": "2026-12-04",
-      "encerrada_em": "2026-12-04",
+      "encerrada_em": null,
       "ausencias": 0
     },
     {
@@ -849,7 +849,7 @@
       "prazo": "2027-01-14",
       "vista_em": "2026-12-04",
       "encerrada_em": null,
-      "ausencias": 0
+      "ausencias": 1
     },
     {
       "id": "gupy:12913358",
@@ -1404,7 +1404,7 @@
       "prazo": "2027-02-04",
       "vista_em": "2026-12-07",
       "encerrada_em": null,
-      "ausencias": 1
+      "ausencias": 2
     },
     {
       "id": "gupy:12999379",
@@ -1769,6 +1769,25 @@
       "ausencias": 0
     },
     {
+      "id": "gupy:13068103",
+      "fonte": "gupy",
+      "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - PAN/MT",
+      "empresa": "Programa Cultiva 3tentos",
+      "cidade": "Porto Alegre do Norte",
+      "uf": "MT",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://estagio3tentos.gupy.io/job/eyJqb2JJZCI6MTMwNjgxMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-30",
+      "prazo": "2027-02-19",
+      "vista_em": "2026-12-30",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
       "id": "gupy:13068233",
       "fonte": "gupy",
       "titulo": "Estágio em Agronomia - Pesquisa, Desenvolvimento e Inovação (PDI) - Querência/MT",
@@ -1861,6 +1880,25 @@
       "publicada_em": "2026-12-29",
       "prazo": "2027-01-04",
       "vista_em": "2026-12-29",
+      "encerrada_em": null,
+      "ausencias": 0
+    },
+    {
+      "id": "gupy:13081787",
+      "fonte": "gupy",
+      "titulo": "ESTÁGIO EM DESENVOLVIMENTO DE PRODUTO ",
+      "empresa": "Bauducco",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "modelo": "presencial",
+      "nivel": "estagio",
+      "areas": [
+        "ti"
+      ],
+      "link": "https://bauducco.gupy.io/job/eyJqb2JJZCI6MTMwODE3ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "publicada_em": "2026-12-29",
+      "prazo": "2027-03-03",
+      "vista_em": "2026-12-30",
       "encerrada_em": null,
       "ausencias": 0
     },
